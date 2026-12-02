@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Yadav | Team Lead, Automation Developer</title>
+<meta name="description" content="Rahul Yadav is a Python and automation developer from Bengaluru. He builds tools, web scrapers and websites that save time.">
+<meta property="og:title" content="Rahul Yadav | Team Lead, Automation Developer">
+<meta property="og:description" content="Python tools, automation and websites. Based in Bengaluru.">
+<meta name="theme-color" content="#0f172a">
+<style>
+  :root{
+    --bg:#0b1020; --panel:#121a30; --panel2:#17223f; --text:#e8ecf6; --muted:#9aa6c4;
+    --line:#26325a; --accent:#5eead4; --accent2:#818cf8;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f6f8fc; --panel:#ffffff; --panel2:#eef2fb; --text:#0f172a; --muted:#52607f; --line:#d9e0f0; --accent:#0d9488; --accent2:#4f46e5; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .logo{font-weight:700;color:var(--text)}
+  nav a{margin-left:18px;color:var(--muted);font-size:.95rem}
+  nav a:hover{color:var(--text);text-decoration:none}
+  .hero{padding:80px 0 56px}
+  .tag{display:inline-block;font-size:.85rem;color:var(--accent);border:1px solid var(--line);padding:4px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:0 0 14px}
+  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:640px;margin:0 0 26px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:10px 18px;border-radius:10px;font-weight:600;border:1px solid var(--line);color:var(--text)}
+  .btn.primary{background:var(--accent);color:#04201c;border-color:var(--accent)}
+  .btn:hover{text-decoration:none;transform:translateY(-1px)}
+  section{padding:48px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.6rem;margin:0 0 22px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:8px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .stat b{display:block;font-size:1.8rem;color:var(--accent)}
+  .stat small{color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+  .card h3{margin:0 0 8px;font-size:1.1rem}
+  .card p{margin:0 0 14px;color:var(--muted);font-size:.96rem;flex:1}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+  .chip{font-size:.78rem;background:var(--panel2);border:1px solid var(--line);color:var(--muted);padding:2px 9px;border-radius:999px}
+  .links a{font-size:.92rem;font-weight:600}
+  .timeline{border-left:2px solid var(--line);margin-left:6px;padding-left:22px}
+  .job{position:relative;margin-bottom:28px}
+  .job::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+  .job h3{margin:0}
+  .job .meta{color:var(--muted);font-size:.9rem;margin:2px 0 8px}
+  .job ul{margin:0;padding-left:18px;color:var(--muted)}
+  .job li{margin-bottom:4px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skills span{background:var(--panel);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.92rem}
+  footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:.9rem}
+  .contact{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+  @media (max-width:640px){ nav a{margin-left:12px;font-size:.88rem} .hero{padding:56px 0 40px} }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Rahul Yadav</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <span class="tag">Bengaluru, India &middot; Open to new roles</span>
+      <h1>Hi, I am Rahul.<br>I build <span>tools that save time.</span></h1>
+      <p class="lead">Team Lead and Automation Developer. I work with Python to build automation tools, web scrapers and websites that remove boring manual work.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="https://www.linkedin.com/in/rahul-yadav-swehul/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/SWEHULYADAV" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p>I am a Python developer and team lead from Bengaluru. I like making tools that do the boring jobs for people, so they can spend time on real work.</p>
+      <p>At my company I lead the automation team. I plan the work, guide the team and make sure tools are ready on time. I handle the full process of a project: understanding what is needed, planning, writing code, testing, making it live and fixing issues after that.</p>
+      <p>I also take freelance work. I make websites and small tools for clients, and I have built and delivered projects for college students.</p>
+      <div class="stats">
+        <div class="stat"><b>20+</b><small>tools built for my team</small></div>
+        <div class="stat"><b>~50%</b><small>faster work for the team</small></div>
+        <div class="stat"><b>20-30%</b><small>more work done</small></div>
+        <div class="stat"><b>60%+</b><small>fewer errors</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Work</h2>
+      <div class="timeline">
+        <div class="job">
+          <h3>Team Lead - Automation Developer</h3>
+          <div class="meta">Copyright Integrity International &middot; Feb 2025 to now &middot; Bengaluru</div>
+          <ul>
+            <li>Lead the automation team and take care of tech work from start to end</li>
+            <li>Built 20+ Python tools for anti-piracy work that the team uses every day</li>
+            <li>Team now works about 50% faster and errors went down by more than 60%</li>
+            <li>Tools for checking links, collecting data, filling forms and sending notices</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Freelance Developer</h3>
+          <div class="meta">SWEHUL &middot; Mar 2024 to now &middot; Remote</div>
+          <ul>
+            <li>Make websites and small tools for clients</li>
+            <li>Built and delivered final year projects for college students</li>
+            <li>Write Python scripts to save time on manual work like data collection and Excel work</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Python Developer (Intern)</h3>
+          <div class="meta">Branding Catalyst Pvt Ltd &middot; Jul 2024 to Oct 2024</div>
+          <ul>
+            <li>Built an office tracking system with Python, YOLO and OpenCV that counts people entering and leaving</li>
+            <li>Added attendance, break time and phone usage tracking</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="grid">
+
+        <article class="card">
+          <h3>QWETHOS-Uncensored</h3>
+          <p>One notebook that runs a coding AI model (Qwen 27B) on a free Kaggle or Colab GPU. It gives you an OpenAI-style API, MCP tools and a web console.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Jupyter</span><span class="chip">llama.cpp</span><span class="chip">MCP</span></div>
+          <div class="links"><a href="https://github.com/SWEHULYADAV/QWETHOS-Uncensored" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+        </article>
+
+        <article class="card">
+          <h3>RepoPilot</h3>
+          <p>A desktop app that finds the best GitHub repo for your task, and lets you manage local git and GitHub from one window. It also works as an MCP server.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Git</span><span class="chip">GitHub API</span><span class="chip">Desktop app</span></div>
+          <div class="links"><a href="https://github.com/SWEHULYADAV/RepoPilot" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+        </article>
+
+        <article class="card">
+          <h3>PromptKeep</h3>
+          <p>A browser extension that saves and exports your chats from different AI websites in a few formats.</p>
+          <div class="chips"><span class="chip">JavaScript</span><span class="chip">Browser extension</span></div>
+          <div class="links"><a href="https://github.com/SWEHULYADAV/PromptKeep" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+        </article>
+
+        <article class="card">
+          <h3>SKick</h3>
+          <p>An open source tool that helps AI coding assistants research, plan, build, test and check a project. Works on Windows, Mac and Linux.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">AI tools</span><span class="chip">Open source</span></div>
+          <div class="links"><a href="https://github.com/SWEHULYADAV/SKick" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+        </article>
+
+        <article class="card">
+          <h3>GenProxy</h3>
+          <p>A Python API that finds free public proxies, checks if they work, gives each one a score and serves a working one when you ask.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">API</span><span class="chip">Networking</span></div>
+          <div class="links"><a href="https://github.com/SWEHULYADAV/GenProxy" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+        </article>
+
+        <article class="card">
+          <h3>X-Path Locator Extension</h3>
+          <p>A browser extension that records clicks and dropdowns on a page and gives tested locators. You can download ready Playwright or Selenium scripts.</p>
+          <div class="chips"><span class="chip">JavaScript</span><span class="chip">Playwright</span><span class="chip">Selenium</span></div>
+          <div class="links"><a href="https://github.com/SWEHULYADAV/X-Path-Locator-Extension" target="_blank" rel="noopener">View on GitHub &rarr;</a></div>
+        </article>
+
+      </div>
+      <p style="margin-top:22px"><a href="https://github.com/SWEHULYADAV?tab=repositories" target="_blank" rel="noopener">See all my repositories on GitHub &rarr;</a> (including my older learning projects)</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Python</span><span>Automation</span><span>Web scraping</span><span>APIs</span>
+        <span>Flask</span><span>FastAPI</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>Browser extensions</span><span>Playwright</span><span>Git and GitHub</span>
+        <span>OpenCV</span><span>YOLO</span><span>Team leading</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>I am open to new roles in Bengaluru and to freelance work. The best way to reach me is a message on LinkedIn.</p>
+      <div class="contact">
+        <a class="btn primary" href="https://www.linkedin.com/in/rahul-yadav-swehul/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+        <a class="btn" href="https://github.com/SWEHULYADAV" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.youtube.com/@SWEHUL" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Rahul Yadav. Made with plain HTML and CSS.</div>
+</footer>
+
+</body>
+</html>
