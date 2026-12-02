@@ -11,7 +11,11 @@
   :root{ --bg:#14130f; --panel:#1c1b15; --text:#e9e5d8; --muted:#9b9788; --line:#2f2d24; --accent:#f0a64a; --ok:#8fbf6a; }
   [data-theme="light"]{ --bg:#f7f4ec; --panel:#ffffff; --text:#1d1c18; --muted:#66624f; --line:#dcd6c4; --accent:#a8560a; --ok:#3f7a1f; }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--line) var(--bg)}
+  ::-webkit-scrollbar{width:6px;height:6px}
+  ::-webkit-scrollbar-track{background:var(--bg)}
+  ::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}
+  ::-webkit-scrollbar-thumb:hover{background:var(--muted)}
   body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 ui-monospace,"Cascadia Code",Consolas,Menlo,monospace}
   a{color:var(--accent);text-underline-offset:3px}
   .page{max-width:760px;margin:0 auto;padding:0 22px}
@@ -88,6 +92,7 @@ errors       -60%</div>
   <section id="projects">
     <h2>projects</h2>
 
+    <div id="plist">
     <a class="proj" data-repo="QWETHOS-Uncensored" href="https://github.com/SWEHULYADAV/QWETHOS-Uncensored">
       <span class="n">QWETHOS-Uncensored</span><span class="meta"></span>
       <p>One notebook that runs a Qwen 27B coding model on a free Kaggle GPU and gives you an OpenAI-style API. Core part tested live on Kaggle. Colab and Telegram parts are not fully tested yet.</p>
@@ -112,6 +117,7 @@ errors       -60%</div>
       <span class="n">X-Path-Locator-Extension</span><span class="meta"></span>
       <p>Browser extension that records your clicks on a page and gives you locators and Playwright or Selenium scripts.</p>
     </a>
+    </div>
 
     <p class="note">My <a href="https://github.com/SWEHULYADAV?tab=repositories">GitHub</a> also has older repos from when I was learning. I left them as they are.</p>
   </section>
@@ -174,25 +180,38 @@ errors       -60%</div>
     setTimeout(next,500);
   }
 
-  // live info from GitHub for each project (language and last update). Page works without it.
-  var cards=document.querySelectorAll('[data-repo]');
+  // PROJECTS COME FROM GITHUB. To show a new repo here: open the repo on GitHub,
+  // click the gear next to "About", add the topic "portfolio". No code change needed.
+  // The latest updated repo shows on top. The list written in the HTML is only a backup
+  // if GitHub cannot be reached.
+  var USER='SWEHULYADAV', TOPIC='portfolio';
+  var box=document.getElementById('plist');
   function ago(d){
     var days=Math.floor((Date.now()-new Date(d))/864e5);
     if(days<1)return 'today'; if(days<31)return days+'d ago';
     var m=Math.floor(days/30); return m<12? m+' mo ago' : Math.floor(m/12)+' y ago';
   }
-  cards.forEach(function(c){
-    var name=c.getAttribute('data-repo'),key='repo:'+name,meta=c.querySelector('.meta');
-    function show(r){
-      var bits=[]; if(r.language)bits.push(r.language); if(r.pushed_at)bits.push('updated '+ago(r.pushed_at));
-      meta.textContent=bits.length?'['+bits.join(' | ')+']':'';
-    }
-    try{var s=sessionStorage.getItem(key);if(s){show(JSON.parse(s));return}}catch(e){}
-    fetch('https://api.github.com/repos/SWEHULYADAV/'+name).then(function(r){return r.ok?r.json():null}).then(function(r){
-      if(!r)return; var o={language:r.language,pushed_at:r.pushed_at};
-      try{sessionStorage.setItem(key,JSON.stringify(o))}catch(e){} show(o);
-    }).catch(function(){});
-  });
+  function render(repos){
+    var list=repos.filter(function(r){return !r.fork && !r.private && (r.topics||[]).indexOf(TOPIC)>-1})
+      .sort(function(a,b){return new Date(b.pushed_at)-new Date(a.pushed_at)});
+    if(!list.length)return;
+    box.innerHTML='';
+    list.forEach(function(r){
+      var a=document.createElement('a');a.className='proj';a.href=r.html_url;
+      var n=document.createElement('span');n.className='n';n.textContent=r.name;a.appendChild(n);
+      var bits=[];if(r.language)bits.push(r.language);bits.push('updated '+ago(r.pushed_at));
+      var m=document.createElement('span');m.className='meta';m.textContent='['+bits.join(' | ')+']';a.appendChild(m);
+      if(r.description){var p=document.createElement('p');p.textContent=r.description;a.appendChild(p)}
+      box.appendChild(a);
+    });
+  }
+  var cached=null;try{cached=JSON.parse(sessionStorage.getItem('repos'))}catch(e){}
+  if(cached){render(cached)}else{
+    fetch('https://api.github.com/users/'+USER+'/repos?per_page=100&sort=pushed')
+      .then(function(r){return r.ok?r.json():null})
+      .then(function(d){if(!d)return;try{sessionStorage.setItem('repos',JSON.stringify(d))}catch(e){}render(d)})
+      .catch(function(){});
+  }
 })();
 </script>
 </body>
