@@ -6,7 +6,7 @@ Lead character: **Rahul Yadav**. Ye `portfolio/source-art/talking-avatar-rig/` k
 |---|---|---|
 | `avatar-rig-lite.svg` | wahi rig: blink (eyelids), 6 muh shapes (AA, E, O, U, M, F), haath ka gesture-warp, saare id same | ~9 KB |
 | `avatar-base.webp` | base painting (pehle 15.3 MB vector), 1200 px, transparent | ~100 KB |
-| `avatar-controller.js` | original controller, bina badlav | ~2 KB |
+| `avatar-controller.js` | blink, mouth shapes aur stronger forearm gestures ka controller | ~2 KB |
 
 Kul ~111 KB (pehle 15.6 MB). API same: `new AvatarRig(svg)`, `setBlink(0..1)`, `setMouth('AA'...)`, `setArms(l, r)`, `reset()`.
 SVG ko inline daalo (img se nahi), aur `avatar-base.webp` usi folder se serve ho.

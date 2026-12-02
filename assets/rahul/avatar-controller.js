@@ -6,14 +6,14 @@ class AvatarRig {
     this.angles=[0,0]; this.viseme='REST'; this.blinkValue=0;
   }
   setArms(left=0,right=0) {
-    left=Math.max(-14,Math.min(5,Number(left)||0)); right=Math.max(-5,Math.min(14,Number(right)||0));
+    left=Math.max(-22,Math.min(7,Number(left)||0)); right=Math.max(-7,Math.min(22,Number(right)||0));
     const moving=Math.abs(left)+Math.abs(right)>.05;
     // A continuous local warp preserves the hoodie and avoids cutout seams.
     // Hidden clip groups remain available to editors for manual layer-based animation.
     if(moving!==this.moving){this.parts['neutral-art'].setAttribute('filter',moving?'url(#gesture-warp)':'none');this.moving=moving;}
     if(Math.abs(left-this.angles[0])+Math.abs(right-this.angles[1])>.08){
-      const l=-left/50, r=right/50;
-      this.svg.querySelector('#gesture-matrix').setAttribute('values',`${(-l*.12).toFixed(4)} ${(r*.12).toFixed(4)} 0 0 .5 ${l.toFixed(4)} ${r.toFixed(4)} 0 0 .5 0 0 0 0 .5 0 0 0 0 1`);
+      const l=-left/43, r=right/43;
+      this.svg.querySelector('#gesture-matrix').setAttribute('values',`${(l*.32).toFixed(4)} ${(-r*.32).toFixed(4)} 0 0 .5 ${l.toFixed(4)} ${r.toFixed(4)} 0 0 .5 0 0 0 0 .5 0 0 0 0 1`);
       this.parts['left-forearm'].setAttribute('transform',`rotate(${left.toFixed(2)} 151 519)`);
       this.parts['right-forearm'].setAttribute('transform',`rotate(${right.toFixed(2)} 477 519)`);
       this.angles=[left,right];

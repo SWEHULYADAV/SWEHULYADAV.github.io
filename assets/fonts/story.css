@@ -1,0 +1,9 @@
+@font-face{
+  font-family:"Barlow Condensed";
+  src:url("BarlowCondensed-Black.ttf") format("truetype");
+  font-style:normal;
+  font-weight:900;
+  font-display:swap;
+}
+:root{--comic:"Barlow Condensed","Arial Narrow",sans-serif}
+.comic-lettering{font-family:var(--comic);font-weight:900}
