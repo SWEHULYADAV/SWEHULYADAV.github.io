@@ -1,217 +1,739 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-mode="direct">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rahul Yadav | Team Lead, Automation Developer</title>
-<meta name="description" content="Rahul Yadav is a Python and automation developer from Bengaluru. Team lead at Copyright Integrity International.">
+<meta name="description" content="Rahul Yadav is a Python and automation developer and team lead in Bengaluru. He builds desktop apps, websites, web apps, browser extensions and AI tools.">
 <meta property="og:title" content="Rahul Yadav | Team Lead, Automation Developer">
-<meta property="og:description" content="Python tools and automation. Bengaluru.">
+<meta property="og:description" content="Python and automation developer. I build tools that remove manual work, from idea to live.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swehulyadav.github.io/">
+<meta name="theme-color" content="#0a0f1e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0f1e'/%3E%3Cpath d='M9 22V10h7a4 4 0 010 8h-7' fill='none' stroke='%2322d3ee' stroke-width='3'/%3E%3C/svg%3E">
 <style>
-  :root{ --bg:#14130f; --panel:#1c1b15; --text:#e9e5d8; --muted:#9b9788; --line:#2f2d24; --accent:#f0a64a; --ok:#8fbf6a; }
-  [data-theme="light"]{ --bg:#f7f4ec; --panel:#ffffff; --text:#1d1c18; --muted:#66624f; --line:#dcd6c4; --accent:#a8560a; --ok:#3f7a1f; }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--line) var(--bg)}
-  ::-webkit-scrollbar{width:6px;height:6px}
-  ::-webkit-scrollbar-track{background:var(--bg)}
-  ::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}
-  ::-webkit-scrollbar-thumb:hover{background:var(--muted)}
-  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 ui-monospace,"Cascadia Code",Consolas,Menlo,monospace}
-  a{color:var(--accent);text-underline-offset:3px}
-  .page{max-width:760px;margin:0 auto;padding:0 22px}
-  .top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-  .top nav a{color:var(--muted);margin-right:18px;text-decoration:none}
-  .top nav a:hover{color:var(--text)}
-  #theme{background:none;border:1px solid var(--line);color:var(--muted);font:inherit;padding:3px 10px;border-radius:6px;cursor:pointer}
-  #theme:hover{color:var(--text)}
-  h1{font-size:2.3rem;line-height:1.15;margin:34px 0 6px;font-weight:700}
-  .role{color:var(--muted);margin:0 0 26px}
-  .term{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-size:.9rem;min-height:178px;white-space:pre-wrap;overflow-x:auto}
-  .term .p{color:var(--accent)} .term .ok{color:var(--ok)} .term .m{color:var(--muted)}
-  .cur{display:inline-block;width:8px;height:1em;background:var(--text);vertical-align:-2px;animation:b 1s steps(1) infinite}
-  @keyframes b{50%{opacity:0}}
-  section{margin-top:64px}
-  h2{font-size:1rem;font-weight:700;margin:0 0 18px;color:var(--muted)}
-  h2::before{content:"## ";color:var(--accent)}
-  p{margin:0 0 14px}
-  .row{display:grid;grid-template-columns:150px 1fr;gap:6px 22px;margin-bottom:22px}
-  .row .when{color:var(--muted);font-size:.88rem}
-  .row b{display:block}
-  .proj{display:block;padding:14px 0;border-top:1px solid var(--line)}
-  .proj:last-of-type{border-bottom:1px solid var(--line)}
-  .proj .n{font-weight:700}
-  .proj .meta{color:var(--muted);font-size:.82rem;margin-left:8px}
-  .proj p{margin:4px 0 0;color:var(--muted);font-size:.93rem}
-  .note{color:var(--muted);font-size:.9rem;margin-top:16px}
-  footer{margin:70px 0 50px;color:var(--muted);font-size:.85rem}
-  @media (max-width:620px){ .row{grid-template-columns:1fr} h1{font-size:1.8rem} .top nav a{margin-right:11px} }
-  @media (prefers-reduced-motion:reduce){ .cur{animation:none} html{scroll-behavior:auto} }
+:root{--bg:#0a0f1e;--panel:#111a30;--line:#22304f;--text:#e6edf7;--mut:#93a4c0;--acc:#22d3ee;--accink:#04121a;--font:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:root[data-theme=light]{--bg:#f4f7fb;--panel:#ffffff;--line:#d3dcea;--text:#0f1b2d;--mut:#51627d;--acc:#0891b2;--accink:#ffffff}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f4f7fb;--panel:#ffffff;--line:#d3dcea;--text:#0f1b2d;--mut:#51627d;--acc:#0891b2;--accink:#ffffff}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}::-webkit-scrollbar-thumb:hover{background:var(--acc)}::-webkit-scrollbar-track{background:transparent}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--font)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.hi{color:var(--mut);font-size:.92em;margin-top:2px}
+header{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:10px clamp(14px,4vw,40px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .brand{font:700 17px var(--mono);color:var(--text)}
+header nav{display:flex;gap:16px;margin-left:auto;font-size:14px}
+header nav a{color:var(--mut)}header nav a:hover{color:var(--acc);text-decoration:none}
+.btn{font:600 14px var(--font);border:1px solid var(--line);background:var(--panel);color:var(--text);padding:7px 13px;border-radius:9px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--acc);text-decoration:none}
+.btn.pri{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.hbtns{display:flex;gap:8px;margin-left:auto}
+nav+.hbtns{margin-left:0}
+main{max-width:1000px;margin:0 auto;padding:0 clamp(14px,4vw,32px) 60px}
+section{padding:56px 0 8px}
+h2{font:700 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:0 0 18px}
+h1{font:800 clamp(30px,6vw,52px)/1.1 var(--font);margin:0 0 8px}
+.sub{font:600 clamp(16px,2.4vw,20px) var(--font);color:var(--mut);margin:0 0 20px}
+.lead p{max-width:720px;margin:0 0 14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:22px 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.fact b{display:block;font:800 30px var(--mono);color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 13px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card .meta{color:var(--mut);font-size:13px;margin-bottom:10px;font-family:var(--mono)}
+.card ul{margin:0 0 8px;padding-left:18px}.card li{margin-bottom:4px}
+.card .tags{color:var(--mut);font-size:13px;font-family:var(--mono)}
+.skills .card h3{font:700 14px var(--mono);color:var(--acc)}
+.job{margin-bottom:14px}
+footer{max-width:1000px;margin:0 auto;padding:30px clamp(14px,4vw,32px);color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+/* ---------- story ---------- */
+#story{display:none}
+html[data-mode=visual] #story{display:block}
+html[data-mode=visual] .direct,html[data-mode=visual] header nav,html[data-mode=visual] footer{display:none}
+html[data-mode=visual] .hbtns{margin-left:auto}
+html[data-mode=direct] #story{display:none}
+#stage{position:relative;overflow:hidden;height:calc(100vh - 62px - 74px);min-height:420px;background:radial-gradient(120% 90% at 50% 0%,#101a36 0%,#0a0f1e 70%);color:#e6edf7;user-select:none}
+.layer{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:14px 14px 150px;will-change:transform,opacity}
+.layer svg{max-width:100%;max-height:100%;overflow:visible}
+.win{background:#111a30;border:1px solid #2a3b61;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.45);width:min(760px,94%);overflow:hidden}
+.win .bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid #22304f;background:#0e1730}
+.win .bar i{width:10px;height:10px;border-radius:50%;background:#2a3b61;display:block}
+.win .body{padding:clamp(16px,3.2vw,28px);min-height:200px}
+.mono{font-family:var(--mono)}
+.big{font:800 clamp(30px,8vw,76px)/1.05 var(--font);text-shadow:2px 0 rgba(255,60,120,.55),-2px 0 rgba(0,200,255,.55)}
+.accent{color:#22d3ee}
+.t-line{font:500 clamp(12px,2.4vw,17px)/1.9 var(--mono);white-space:pre;overflow:hidden;color:#cfe0f5}
+.t-line.flag{background:rgba(34,211,238,.16);color:#22d3ee;border-radius:4px}
+#cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:min(860px,92%);text-align:left;background:#0b1428;border:2px solid #22d3ee;border-radius:4px;box-shadow:5px 5px 0 #22d3ee;padding:10px 16px;opacity:0;z-index:5}
+#cap:before{content:"NARRATOR";position:absolute;top:-10px;left:12px;background:#22d3ee;color:#04121a;font:800 10px var(--mono);letter-spacing:.14em;padding:2px 7px}
+#stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(34,211,238,.13) 1.3px,transparent 1.6px);background-size:11px 11px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+.big.ctitle{font-family:Impact,"Arial Black",sans-serif;font-weight:900;letter-spacing:.03em;color:#ffd45a;-webkit-text-stroke:3px #05080f;paint-order:stroke fill;text-shadow:5px 5px 0 #05080f,9px 9px 0 #22d3ee}
+.cover{position:absolute;inset:0;z-index:7;display:flex;align-items:center;justify-content:center;background:#080d1b}
+.cv-in{position:relative;width:min(340px,78vw,calc((100vh - 220px)*.74));aspect-ratio:3/4;border:5px solid #05080f;background:#ffd45a;box-shadow:10px 10px 0 #22d3ee,0 30px 60px rgba(0,0,0,.5);overflow:hidden;color:#05080f}
+.cv-price{position:absolute;top:8px;left:8px;z-index:3;border:3px solid #05080f;background:#fff;font:900 13px Impact,"Arial Black",sans-serif;padding:3px 7px;line-height:1.1;text-align:center}
+.cv-title{position:absolute;top:10px;left:0;right:0;z-index:3;text-align:center;font:900 clamp(34px,11vw,58px)/.92 Impact,"Arial Black",sans-serif;color:#fff;-webkit-text-stroke:2px #05080f;text-shadow:4px 4px 0 #05080f;letter-spacing:.02em}
+.cv-art{position:absolute;left:0;right:0;top:34%;bottom:15%;background:repeating-conic-gradient(from 0deg at 50% 100%,#22d3ee 0 9deg,#0fa5c0 9deg 18deg);border-top:4px solid #05080f;border-bottom:4px solid #05080f;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.cv-art img{width:82%;display:block;margin-bottom:-6%}
+.cv-strip{position:absolute;left:-4%;right:-4%;bottom:16%;z-index:3;background:#fff;border:3px solid #05080f;transform:rotate(-2.5deg);text-align:center;font:900 clamp(11px,3.4vw,16px) Impact,"Arial Black",sans-serif;letter-spacing:.06em;padding:5px 4px}
+.cv-foot{position:absolute;left:0;right:0;bottom:0;height:15%;display:flex;align-items:center;justify-content:center;font:800 12px var(--mono);letter-spacing:.14em}
+.sfx{position:absolute;z-index:4;font:900 clamp(34px,10vw,84px)/1 Impact,"Arial Black",var(--font);color:#fff;-webkit-text-stroke:2px #04121a;text-shadow:5px 5px 0 #22d3ee,-2px 0 rgba(255,60,120,.6);letter-spacing:.02em;opacity:0;pointer-events:none;white-space:nowrap}
+#cap .en{font:600 clamp(16px,2.8vw,24px)/1.3 var(--font);color:#fff}
+#cap .hi{font-size:clamp(13px,2vw,16px);color:#9fb2d1;margin-top:3px}
+#hud{display:flex;align-items:center;gap:10px;padding:10px clamp(14px,4vw,40px);background:var(--bg);border-top:1px solid var(--line);height:74px}
+#segs{flex:1;display:flex;gap:3px;height:22px;align-items:center;min-width:80px}
+.seg{flex:1;height:6px;background:var(--line);border-radius:3px;position:relative;cursor:pointer;padding:0;border:0}
+.seg:hover{height:9px}.seg i{position:absolute;left:0;top:0;bottom:0;background:var(--acc);border-radius:3px;width:0}
+#clock{font:12px var(--mono);color:var(--mut);min-width:42px;text-align:right}
+.ibtn{width:36px;height:36px;padding:0;justify-content:center}
+.pill{padding:6px 14px;border:1px solid var(--acc);border-radius:999px;font:700 14px var(--font);color:#04121a;background:#22d3ee;cursor:pointer;pointer-events:auto}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tl-wrap{position:absolute;left:0;right:0;top:50%;height:200px;margin-top:-110px}
+.tl-line{position:absolute;left:0;top:70px;height:3px;background:#22d3ee;width:0}
+.tl-item{position:absolute;top:0;width:210px;opacity:0}
+.tl-item .dot{width:16px;height:16px;border-radius:50%;background:#22d3ee;margin:63px 0 0 0}
+.tl-item .y{font:700 14px var(--mono);color:#22d3ee;position:absolute;top:28px;left:0}
+.tl-item .tx{font:700 17px var(--font);margin-top:12px;color:#fff;line-height:1.25}
+.tl-item .sm{font-size:13px;color:#9fb2d1;margin-top:2px}
+.node{position:absolute}
+.lbl{font:700 clamp(15px,3vw,22px) var(--font);color:#fff}
+.bar-row{margin:14px 0}
+.bar-row .top{display:flex;justify-content:space-between;font:600 clamp(14px,2.6vw,19px) var(--font);margin-bottom:6px;color:#fff}
+.bar-row .top b{font-family:var(--mono);color:#22d3ee}
+.track{height:12px;background:#1b2a4a;border-radius:6px;overflow:hidden}.fill{height:100%;background:#22d3ee;width:0;border-radius:6px}
+.demo{font:11px var(--mono);color:#7f93b4;letter-spacing:.1em;text-transform:uppercase}
+.face-grid{display:flex;gap:clamp(16px,4vw,40px);align-items:center;flex-wrap:wrap;justify-content:center}
+.scanbox{position:relative;width:min(220px,40vw);aspect-ratio:4/5;border:1px solid #2a3b61;border-radius:12px;overflow:hidden;background:#0e1730}
+.scanbox svg{width:100%;height:100%}
+.scanline{position:absolute;left:0;right:0;height:2px;background:#22d3ee;box-shadow:0 0 12px #22d3ee;top:0}
+.data{font:500 clamp(14px,2.6vw,20px)/2 var(--mono);color:#cfe0f5;min-width:min(300px,80vw)}
+.data .k{color:#7f93b4}
+#nojs{display:none}
+@media (max-width:640px){header nav{display:none}.hbtns{margin-left:auto}.tl-item{width:170px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<noscript><style>#story{display:none!important}.direct{display:block!important}</style></noscript>
 </head>
 <body>
-<div class="page">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gSkin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffdcbc"/><stop offset="1" stop-color="#d49a70"/></linearGradient>
+<linearGradient id="gHair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34405f"/><stop offset="1" stop-color="#0d1222"/></linearGradient>
+<linearGradient id="gShirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fe3f7"/><stop offset="1" stop-color="#0b7f95"/></linearGradient>
+<symbol id="avatar" viewBox="0 0 40 50">
+<path d="M2 50c0-12 8-18 18-18s18 6 18 18z" fill="url(#gShirt)" stroke="#071018" stroke-width=".7"/>
+<path d="M14 33.500l6 7 6-7z" fill="#0a2b34"/>
+<rect x="16.500" y="26" width="7" height="9" rx="3" fill="#c48a62"/>
+<circle cx="9.300" cy="19" r="2.100" fill="#d9a07a"/><circle cx="30.700" cy="19" r="2.100" fill="#c48a62"/>
+<ellipse cx="20" cy="18" rx="10.500" ry="11.500" fill="url(#gSkin)" stroke="#071018" stroke-width=".7"/>
+<path d="M8.800 17c-1.300-9.500 5-14.500 11.200-14.500S32.500 7.500 31.200 17c-1.800-4-4-6.200-6.200-6.800-3.200 1.600-9.400 1.600-12.600 0-2.300.6-3.500 2.800-3.600 6.800z" fill="url(#gHair)"/>
+<path d="M12.500 14.800c1.500-.9 3.200-.9 4.700-.2M22.800 14.600c1.500-.7 3.200-.7 4.700.2" stroke="#1a2036" stroke-width="1" fill="none" stroke-linecap="round"/>
+<ellipse cx="15.800" cy="18.600" rx="1.900" ry="1.500" fill="#fff"/><ellipse cx="24.200" cy="18.600" rx="1.900" ry="1.500" fill="#fff"/>
+<circle cx="16" cy="18.700" r="1.050" fill="#1a2036"/><circle cx="24" cy="18.700" r="1.050" fill="#1a2036"/>
+<circle cx="16.350" cy="18.300" r=".35" fill="#fff"/><circle cx="24.350" cy="18.300" r=".35" fill="#fff"/>
+<path d="M20 20.500c-.6 1.700-.8 2.300 .3 2.600" stroke="#b4795a" stroke-width=".7" fill="none" stroke-linecap="round"/>
+<path d="M15.800 25c2.600 2.300 5.800 2.300 8.400 0" stroke="#7a3d2e" stroke-width="1.100" fill="none" stroke-linecap="round"/>
+</symbol>
+</defs></svg>
 
-  <div class="top">
-    <nav><a href="#work">work</a><a href="#projects">projects</a><a href="#contact">contact</a></nav>
-    <button id="theme" type="button" aria-label="Change theme">light</button>
+<header>
+  <a class="brand" href="#top" id="brand">RAHUL YADAV</a>
+  <nav>
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#youtube">YouTube</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="hbtns">
+    <button class="btn" id="modeBtn" type="button" aria-label="Switch between story and direct page">Story</button>
+    <button class="btn ibtn" id="themeBtn" type="button" aria-label="Change theme">&#9680;</button>
   </div>
+</header>
 
-  <h1>Rahul Yadav</h1>
-  <p class="role">Team Lead, Automation Developer. Bengaluru.</p>
-
-  <div class="term" id="term" aria-label="Small terminal animation about my work">$ whoami
-rahul, python developer, team lead
-$ ls tools/
-20+ tools, used by my team every day
-$ cat results.txt
-work speed   +50%
-output       +20-30%
-errors       -60%</div>
-
-  <section>
-    <p>I write Python tools that do the boring work, so people can spend time on real work. I started with freelance projects and now I lead the automation team at a company.</p>
-    <p>I handle a project from start to end: what is needed, how to build it, code, testing, going live, and fixing problems after. I also try new AI tools to see where they help and where they do not.</p>
-  </section>
-
-  <section id="work">
-    <h2>work</h2>
-    <div class="row">
-      <div class="when">Feb 2025 to now</div>
-      <div><b>Team Lead, Automation Developer</b>Copyright Integrity International<p style="margin-top:6px;color:var(--muted)">I lead the automation work. I built 20+ tools that check links, collect data, fill forms and send notices. The team is about 50% faster and makes 60%+ fewer errors.</p></div>
-    </div>
-    <div class="row">
-      <div class="when">Mar 2024 to now</div>
-      <div><b>Freelance Developer</b>SWEHUL<p style="margin-top:6px;color:var(--muted)">Websites, small tools and Python scripts for clients. Also built and delivered projects for college students.</p></div>
-    </div>
-    <div class="row">
-      <div class="when">Jul to Oct 2024</div>
-      <div><b>Python Developer, Intern</b>Branding Catalyst<p style="margin-top:6px;color:var(--muted)">Office tracking system with Python, YOLO and OpenCV. It counts people in and out, and tracks attendance, break time and phone use.</p></div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>projects</h2>
-
-    <div id="plist">
-    <a class="proj" data-repo="QWETHOS-Uncensored" href="https://github.com/SWEHULYADAV/QWETHOS-Uncensored">
-      <span class="n">QWETHOS-Uncensored</span><span class="meta"></span>
-      <p>One notebook that runs a Qwen 27B coding model on a free Kaggle GPU and gives you an OpenAI-style API. Core part tested live on Kaggle. Colab and Telegram parts are not fully tested yet.</p>
-    </a>
-    <a class="proj" data-repo="PromptKeep" href="https://github.com/SWEHULYADAV/PromptKeep">
-      <span class="n">PromptKeep</span><span class="meta"></span>
-      <p>Browser extension that saves your chats from AI websites and exports them.</p>
-    </a>
-    <a class="proj" data-repo="RepoPilot" href="https://github.com/SWEHULYADAV/RepoPilot">
-      <span class="n">RepoPilot</span><span class="meta"></span>
-      <p>Desktop app to find a good GitHub repo for your task, and to manage local git and GitHub in one window.</p>
-    </a>
-    <a class="proj" data-repo="SKick" href="https://github.com/SWEHULYADAV/SKick">
-      <span class="n">SKick</span><span class="meta"></span>
-      <p>Open source helper that guides AI coding assistants through research, planning, building and testing.</p>
-    </a>
-    <a class="proj" data-repo="GenProxy" href="https://github.com/SWEHULYADAV/GenProxy">
-      <span class="n">GenProxy</span><span class="meta"></span>
-      <p>Python API that collects free proxies, checks which ones work and gives you a working one.</p>
-    </a>
-    <a class="proj" data-repo="X-Path-Locator-Extension" href="https://github.com/SWEHULYADAV/X-Path-Locator-Extension">
-      <span class="n">X-Path-Locator-Extension</span><span class="meta"></span>
-      <p>Browser extension that records your clicks on a page and gives you locators and Playwright or Selenium scripts.</p>
-    </a>
-    </div>
-
-    <p class="note">My <a href="https://github.com/SWEHULYADAV?tab=repositories">GitHub</a> also has older repos from when I was learning. I left them as they are.</p>
-  </section>
-
-  <section>
-    <h2>tools</h2>
-    <p>Python, Flask, FastAPI, web scraping, Playwright, Selenium, JavaScript, HTML and CSS, OpenCV, YOLO, Git.</p>
-  </section>
-
-  <section id="contact">
-    <h2>contact</h2>
-    <p>I am open to new roles in Bengaluru and to freelance work. The best way is a message on <a href="https://www.linkedin.com/in/rahul-yadav-swehul/">LinkedIn</a>.</p>
-    <p><a href="https://www.linkedin.com/in/rahul-yadav-swehul/">linkedin</a> &nbsp; <a href="https://github.com/SWEHULYADAV">github</a> &nbsp; <a href="https://www.youtube.com/@SWEHUL">youtube</a></p>
-  </section>
-
-  <footer>Rahul Yadav, 2026</footer>
+<!-- ============ STORY (visual mode) ============ -->
+<div id="story" aria-label="Story about Rahul Yadav">
+  <div id="stage">
+    <div id="cap"><div class="en"></div><div class="hi"></div></div>
+  </div>
+  <div id="hud">
+    <button class="btn ibtn" id="prev" type="button" aria-label="Previous scene">&#9664;</button>
+    <button class="btn ibtn" id="play" type="button" aria-label="Pause or play">&#10074;&#10074;</button>
+    <button class="btn ibtn" id="next" type="button" aria-label="Next scene">&#9654;</button>
+    <div id="segs" role="group" aria-label="Scenes"></div>
+    <span id="clock">0:00</span>
+    <button class="btn pri" id="skip" type="button">Skip the story</button>
+  </div>
 </div>
 
+<!-- ============ DIRECT PAGE ============ -->
+<main class="direct" id="top">
+  <noscript><p style="padding:40px 0">Rahul Yadav, Team Lead, Automation Developer in Bengaluru. Python and automation developer. LinkedIn: linkedin.com/in/rahul-yadav-swehul. GitHub: github.com/SWEHULYADAV. This page needs JavaScript to show all details.</p></noscript>
+  <section id="about" style="padding-top:44px">
+    <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:22px"><img id="pAv" alt="" width="96" height="96" style="border-radius:50%;background:#16213f;border:2px solid var(--acc);object-fit:cover" onerror="this.remove()"><div><h1 id="pName"></h1>
+    <p class="sub" id="pSub" style="margin:0"></p></div></div>
+    <div class="lead" id="pAbout"></div>
+    <div class="facts" id="pFacts"></div>
+    <h2 style="margin-top:26px">What I build</h2>
+    <div class="chips" id="pBuild"></div>
+    <div class="hi" style="margin-top:6px">Jo tool chahiye, wo main banata hoon.</div>
+  </section>
+  <section id="skills" class="skills"><h2>Skills</h2><div class="grid" id="pSkills"></div></section>
+  <section id="work"><h2>Work</h2><div id="pWork"></div><h2 style="margin-top:26px">Education</h2><div class="grid" id="pEdu"></div></section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="hi" style="margin:-8px 0 14px">Ye list GitHub se apne aap aati hai.</p>
+    <div class="grid" id="projGrid"></div>
+  </section>
+  <section id="youtube">
+    <h2>YouTube and content</h2>
+    <div class="card">
+      <h3>SWEHUL on YouTube</h3>
+      <p style="margin:0 0 10px">My own channel. It is still small, but I keep posting and learning. I also make AI videos and posts for clients.</p>
+      <div class="hi" style="margin-bottom:12px">Mera apna channel. Abhi chhota hai, par main post karta aur seekhta rehta hoon. Clients ke liye AI videos aur posts bhi banata hoon.</div>
+      <a class="btn" id="lnkYt2" href="#" target="_blank" rel="noopener">Open channel</a>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="margin:0 0 4px">Want to work together? Message me on LinkedIn.</p>
+    <div class="hi" style="margin-bottom:14px">Saath kaam karna hai? LinkedIn pe message karo.</div>
+    <div class="row" style="justify-content:flex-start">
+      <a class="btn pri" id="lnkLi" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" id="lnkGh" href="#" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" id="lnkYt" href="#" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </section>
+</main>
+<footer class="direct">Plain HTML, CSS and JavaScript.</footer>
+
 <script>
+"use strict";
 (function(){
-  // theme: follow the system, remember the choice
-  var root=document.documentElement, btn=document.getElementById('theme');
-  var saved=null; try{saved=localStorage.getItem('theme')}catch(e){}
-  var theme=saved||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
-  function setTheme(t){root.setAttribute('data-theme',t);btn.textContent=t==='dark'?'light':'dark';theme=t}
-  setTheme(theme);
-  btn.addEventListener('click',function(){var t=theme==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('theme',t)}catch(e){}});
+/* =====================================================================
+   EDIT HERE. This block is the only place you change for new job, promotion
+   or a new phase. Everything else (story and direct page) is built from it.
+   See EDIT_GUIDE.md.
+   ===================================================================== */
+var P={
+  name:"Rahul Yadav",
+  avatar:"avatar.png",                          /* character image, same folder as index.html */
+  title:"Senior Automation Developer, Team Lead",
+  coverLine:"THE SENIOR AUTOMATION DEVELOPER",   /* line on the comic cover at the start */
+  city:"Bengaluru",
+  status:"online",
+  buildShort:"tools, apps, extensions",
+  roleLines:["SENIOR","AUTOMATION","DEVELOPER"],      /* big words in the decode scene */
+  leadLabel:"LEAD",                            /* centre of the team scene */
+  leadTitle:["Team","Lead"],                   /* text under the team scene */
+  links:{linkedin:"https://www.linkedin.com/in/rahul-yadav-swehul/",github:"https://github.com/SWEHULYADAV",youtube:"https://www.youtube.com/@SWEHUL"},
+  cap:{
+    path:{en:"I am from Mumbai. I studied there, then moved to Bengaluru for work.",hi:"Main Mumbai se hoon. Wahin padha, phir kaam ke liye Bengaluru aaya."},
+    lead:{en:"Today I lead the team. Sometimes I still write the code myself.",hi:"Aaj main team lead karta hoon. Kabhi-kabhi code khud bhi likhta hoon."}
+  },
+  about:[
+    {en:"I am a senior Python and automation developer. I lead an automation team at Copyright Integrity International in Bengaluru. I build tools that remove manual work, and I take a project from the first idea to going live and fixing issues after.",
+     hi:"Main senior Python aur automation developer hoon. Bengaluru me Copyright Integrity International me automation team lead karta hoon. Main aise tools banata hoon jo haath ka kaam hatate hain, aur project ko pehle idea se live hone tak, aur uske baad ke fix tak sambhalta hoon."},
+    {en:"My tools made my team about 50% faster and cut errors by more than 60%. I build desktop apps (EXE), websites, web apps, browser extensions and add-ons.",
+     hi:"Mere tools se meri team lagbhag 50% tez hui aur errors 60% se zyada kam hue. Main EXE desktop apps, websites, web apps, browser extensions aur add-ons banata hoon."},
+    {en:"I am AI ready. I use AI coding tools and agents every day to build and test faster, and I review all the code they write. I also make AI videos and posts for clients and run a small YouTube channel, SWEHUL, that I keep growing.",
+     hi:"Main AI ready hoon. Roz AI coding tools aur agents use karta hoon taaki build aur test tez ho, aur unka likha har code main khud review karta hoon. Clients ke liye AI videos aur posts bhi banata hoon aur SWEHUL naam ka chhota YouTube channel chalata hoon, jise main badhata rehta hoon."}
+  ],
+  facts:[
+    {big:"20+",en:"Python tools the team uses every day",hi:"Roz use hone wale tools"},
+    {big:"~50%",en:"faster team, 20-30% more work done",hi:"Team tez, kaam zyada"},
+    {big:"60%+",en:"fewer errors in daily work",hi:"Errors kam"}
+  ],
+  results:[                                    /* story bars. fill = bar length in % (looks only) */
+    {label:"Team speed",value:"+50%",fill:75},
+    {label:"Work done",value:"+20-30%",fill:48},
+    {label:"Errors",value:"-60%",fill:90}
+  ],
+  build:["EXE desktop apps","Websites","Web apps","Browser extensions","Add-ons","Python automation","AI agents and MCP","AI videos"],
+  skills:[
+    {h:"Build",t:"Desktop apps (EXE), websites, web apps, browser extensions, add-ons"},
+    {h:"Code",t:"Python, JavaScript, SQL, Shell, C, C++, HTML, CSS, Flask, FastAPI, REST APIs"},
+    {h:"Automation",t:"Playwright, Selenium, BeautifulSoup, web scraping, Pandas, NumPy, SQLite, Excel and CSV"},
+    {h:"Vision and AI",t:"YOLO, OpenCV, SigLIP, image similarity, embeddings, Generative AI, AI agents, MCP, prompt engineering, LLM APIs"},
+    {h:"Security (authorized apps only)",t:"Burp Suite, Frida, SSL pinning bypass, MobSF, ADB, API testing"},
+    {h:"Lead",t:"Team leading, code review, testing, release, Git and GitHub"}
+  ],
+  /* the biography line in the story. Add a new phase at the END. Oldest first. */
+  phases:[
+    {when:"Roots",title:"I am from Mumbai",sub:"Where it all started"},
+    {when:"2019 - 2022",title:"Graduation: B.Sc. IT",sub:"Shankar Narayan College, Mumbai University"},
+    {when:"2022 - 2024",title:"PG: MCA",sub:"Sambhram Academy, Bengaluru City University"},
+    {when:"Mar 2024",title:"Freelancer and YouTuber",sub:"SWEHUL. The channel is small, but I keep going."},
+    {when:"Jul 2024",title:"Internship: Python",sub:"Branding Catalyst, Mumbai"},
+    {when:"Feb 2025",title:"Team Lead",sub:"Copyright Integrity, Bengaluru"},
+    {when:"2026",title:"Senior, with AI agents and MCP",sub:"Building every day"}
+  ],
 
-  // small typing animation in the terminal (skipped if the visitor prefers less motion)
-  var term=document.getElementById('term');
-  var lines=[
-    ['$ ','p','whoami'],['','','rahul, python developer, team lead'],
-    ['$ ','p','ls tools/'],['','','20+ tools, used by my team every day'],
-    ['$ ','p','cat results.txt'],
-    ['','ok','work speed   +50%'],['','ok','output       +20-30%'],['','ok','errors       -60%']
-  ];
-  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    term.innerHTML='';
-    var i=0,j=0,cur=null,lineEl=null;
-    var cursor=document.createElement('span');cursor.className='cur';
-    function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-    function next(){
-      if(i>=lines.length){term.appendChild(cursor);return}
-      var l=lines[i];
-      if(j===0){
-        lineEl=document.createElement('div');
-        if(l[0]){var p=document.createElement('span');p.className='p';p.textContent=l[0];lineEl.appendChild(p)}
-        var t=document.createElement('span');if(l[1]==='ok')t.className='ok';lineEl.appendChild(t);
-        lineEl._t=t;term.appendChild(lineEl);
-      }
-      var isCmd=l[0]!=='';
-      if(isCmd){
-        lineEl._t.textContent=l[2].slice(0,++j);
-        if(j>=l[2].length){i++;j=0;setTimeout(next,420)}else setTimeout(next,55)
-      }else{
-        lineEl._t.textContent=l[2];i++;j=0;setTimeout(next,200)
-      }
-      lineEl.appendChild(cursor);
-    }
-    setTimeout(next,500);
-  }
+  /* work cards on the direct page. Newest first. */
+  work:[
+    {title:"Team Lead, Automation Developer",org:"Copyright Integrity International",when:"Feb 2025 - Present",place:"Bengaluru",
+     bullets:["Lead the automation team. Plan the work, guide the team, review code and make sure tools are ready on time.","Built 20+ Python tools for anti-piracy work that the team uses every day.","Team works about 50% faster and gets 20-30% more work done. Errors went down by more than 60%.","Trained YOLO models for logo and brand detection and used SigLIP image similarity to match copied content.","Use AI coding tools and agents every day, and review all the code they write."],
+     hi:"Automation team ka lead. 20+ tools, team 50% tez, errors 60% kam."},
+    {title:"Freelance Developer and Creator",org:"SWEHUL (self-employed)",when:"Mar 2024 - Present",place:"Remote",
+     bullets:["Make websites, small tools and Python scripts for clients, for example data collection and Excel work.","Make AI videos and posts for clients. Run my own YouTube channel, SWEHUL.","Built and delivered final year projects for college students."],
+     hi:"Clients ke liye websites, tools, scripts, AI videos aur posts."},
+    {title:"Python Developer (Intern)",org:"Branding Catalyst Pvt Ltd",when:"Jul 2024 - Oct 2024",place:"Mumbai",
+     bullets:["Built an office tracking system with Python, YOLO and OpenCV that counts people coming in and going out.","Added attendance, break time and phone usage tracking, and tuned the image processing for better accuracy."],hi:""}
+  ],
+  education:[
+    {title:"MCA",org:"Bengaluru City University",when:"2022 - 2024",note:"CGPA 8.08, Grade A+"},
+    {title:"B.Sc. Information Technology",org:"Mumbai University",when:"2019 - 2022",note:"CGPA 8.60, Grade A+"}
+  ]
+};
+var $=function(s,r){return (r||document).querySelector(s)};
+var root=document.documentElement;
+var qs=new URLSearchParams(location.search);
+var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // PROJECTS COME FROM GITHUB. To show a new repo here: open the repo on GitHub,
-  // click the gear next to "About", add the topic "portfolio". No code change needed.
-  // The latest updated repo shows on top. The list written in the HTML is only a backup
-  // if GitHub cannot be reached.
-  var USER='SWEHULYADAV', TOPIC='portfolio';
-  var box=document.getElementById('plist');
-  function ago(d){
-    var days=Math.floor((Date.now()-new Date(d))/864e5);
-    if(days<1)return 'today'; if(days<31)return days+'d ago';
-    var m=Math.floor(days/30); return m<12? m+' mo ago' : Math.floor(m/12)+' y ago';
-  }
-  function render(repos){
-    var list=repos.filter(function(r){return !r.fork && !r.private && (r.topics||[]).indexOf(TOPIC)>-1})
-      .sort(function(a,b){return new Date(b.pushed_at)-new Date(a.pushed_at)});
-    if(!list.length)return;
-    box.innerHTML='';
-    list.forEach(function(r){
-      var a=document.createElement('a');a.className='proj';a.href=r.html_url;
-      var n=document.createElement('span');n.className='n';n.textContent=r.name;a.appendChild(n);
-      var bits=[];if(r.language)bits.push(r.language);bits.push('updated '+ago(r.pushed_at));
-      var m=document.createElement('span');m.className='meta';m.textContent='['+bits.join(' | ')+']';a.appendChild(m);
-      if(r.description){var p=document.createElement('p');p.textContent=r.description;a.appendChild(p)}
-      box.appendChild(a);
-    });
-  }
-  var cached=null;try{cached=JSON.parse(sessionStorage.getItem('repos'))}catch(e){}
-  if(cached){render(cached)}else{
-    fetch('https://api.github.com/users/'+USER+'/repos?per_page=100&sort=pushed')
-      .then(function(r){return r.ok?r.json():null})
-      .then(function(d){if(!d)return;try{sessionStorage.setItem('repos',JSON.stringify(d))}catch(e){}render(d)})
-      .catch(function(){});
-  }
+/* ---------- theme ---------- */
+var savedTheme=null;try{savedTheme=localStorage.getItem("theme")}catch(e){}
+if(savedTheme)root.setAttribute("data-theme",savedTheme);
+$("#themeBtn").onclick=function(){
+  var cur=root.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");
+  var nx=cur==="light"?"dark":"light";root.setAttribute("data-theme",nx);try{localStorage.setItem("theme",nx)}catch(e){}
+};
+
+/* ---------- projects from GitHub (topic: portfolio) ---------- */
+var FALLBACK=[
+ {name:"QWETHOS-Uncensored",d:"One Jupyter notebook that runs a Qwen 27B coding model on a free Kaggle or Colab GPU. It gives an OpenAI-style API, MCP tools and a web console. The core part is tested live on Kaggle.",l:"Jupyter Notebook"},
+ {name:"RepoPilot",d:"Python desktop app to search GitHub repositories, manage local git repos and push them to GitHub from one window. Also works as an MCP server.",l:"Python"},
+ {name:"XPathLens",d:"Browser extension that records your clicks on a page and gives tested locators, with ready Playwright or Selenium scripts.",l:"JavaScript"},
+ {name:"SKick",d:"Open source helper that guides AI coding assistants through research, planning, building, testing and checking a project.",l:"Markdown"},
+ {name:"GenProxy",d:"Python API that finds free proxies, checks which ones work, scores them and serves a working one.",l:"Python"},
+ {name:"PromptKeep",d:"Browser extension to save and export your AI chats.",l:"JavaScript"}
+];
+function clean(s){return (s||"").replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}‍]/gu,"").replace(/\s+/g," ").trim()}
+function ago(iso){var d=Math.max(0,(Date.now()-new Date(iso).getTime())/864e5);if(d<1)return"today";if(d<31)return Math.round(d)+" days ago";if(d<365)return Math.round(d/30)+" months ago";return Math.round(d/365)+" years ago"}
+function card(name,desc,lang,upd){
+  var a=document.createElement("a");a.className="card";a.href="https://github.com/SWEHULYADAV/"+name;a.target="_blank";a.rel="noopener";a.style.color="inherit";
+  var h=document.createElement("h3");h.textContent=name;a.appendChild(h);
+  var m=document.createElement("div");m.className="meta";m.textContent=[lang,upd?"updated "+upd:""].filter(Boolean).join(" · ");a.appendChild(m);
+  var p=document.createElement("div");p.textContent=desc;a.appendChild(p);return a;
+}
+function showFallback(){var g=$("#projGrid");g.textContent="";FALLBACK.forEach(function(r){g.appendChild(card(r.name,r.d,r.l,""))})}
+showFallback();
+try{
+  fetch("https://api.github.com/users/SWEHULYADAV/repos?per_page=100&sort=pushed").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(list){
+    var items=list.filter(function(r){return !r.fork&&!r.private&&(r.topics||[]).indexOf("portfolio")>-1}).sort(function(a,b){return new Date(b.pushed_at)-new Date(a.pushed_at)});
+    if(!items.length)return;var g=$("#projGrid");g.textContent="";
+    items.forEach(function(r){g.appendChild(card(r.name,clean(r.description)||"GitHub project",r.language||"",ago(r.pushed_at)))});
+  }).catch(function(){});
+}catch(e){}
+
+/* ---------- mode ---------- */
+var mode="direct";
+function setMode(m,store){
+  mode=m;root.setAttribute("data-mode",m);
+  $("#modeBtn").textContent=m==="visual"?"Direct page":"Story";
+  if(store){try{localStorage.setItem("mode",m)}catch(e){}}
+  if(m==="visual"){resize();render(T);window.scrollTo(0,0)}else{playing=false;syncPlay()}
+}
+$("#modeBtn").onclick=function(){setMode(mode==="visual"?"direct":"visual",true);if(mode==="visual"){T=0;playing=!reduce;syncPlay()}};
+$("#skip").onclick=function(){setMode("direct",true);window.scrollTo(0,0)};
+$("#brand").onclick=function(){window.scrollTo(0,0)};
+
+/* ---------- engine helpers ---------- */
+function K(x){return x<0?0:x>1?1:x}
+function seg(t,a,b){return K((t-a)/(b-a))}
+function eo(x){x=K(x);return 1-Math.pow(1-x,3)}
+function sp(x){if(x<=0)return 0;if(x>=1)return 1;return 1-Math.exp(-7*x)*Math.cos(9*x)}
+function mixc(a,b,p){p=K(p);var r=[];for(var i=0;i<3;i++)r.push(Math.round(a[i]+(b[i]-a[i])*p));return "rgb("+r.join(",")+")"}
+function rng(seed){var a=seed>>>0;return function(){a=(a+0x6D2B79F5)>>>0;var t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
+function h(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
+var NS="http://www.w3.org/2000/svg";
+function sv(tag,attrs,parent){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+
+function mkSfx(layer,text,x,y,rot){var e=h("div","sfx",text);e.style.left=x;e.style.top=y;layer.appendChild(e);return function(lt,a,b){var q=sp(seg(lt,a,a+.35))*(1-seg(lt,b-.25,b));e.style.opacity=String(K(q*3));e.style.transform="rotate("+rot+"deg) scale("+(.4+.6*K(q))+")"}}
+function mkPanels(){var pn=h("div","");pn.style.cssText="position:absolute;left:4%;right:4%;top:6%;bottom:22%;display:flex;gap:10px;opacity:0;z-index:0";
+  ["#1b2a4a","#0fa5c0","#b4492f"].forEach(function(col){var q=h("div","");q.style.cssText="flex:1;border:4px solid #05080f;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%);background-color:"+col+";background-image:radial-gradient(rgba(0,0,0,.28) 1.4px,transparent 1.7px);background-size:9px 9px";pn.appendChild(q)});return pn}
+var stage=$("#stage");
+var scenes=[];
+/* scene list: [start, duration] seconds, built from durations */
+var DUR=[11.2,5,8,5,7,6,Math.ceil(.3+P.phases.length*1.6+1.2),5,Math.max(6,Math.ceil(.6+P.results.length*.8+2.2)),Math.max(7,Math.ceil(.3+P.build.length*.42+1.8)),8];
+var START=[];(function(){var s=0;for(var i=0;i<DUR.length;i++){START.push(s);s+=DUR[i]}})();
+var TOTAL=START[START.length-1]+DUR[DUR.length-1];
+
+/* captions: [start,end,en,hi] in seconds */
+var CUES_REL=[
+ [0,5.8,8.3,"6 AM. I wake up. No chai. No coffee. Only code.","Subah 6 baje uthta hoon. Na chai, na coffee. Sirf code."],
+ [0,8.6,10.9,"You want to know who I am? Come, I will show you my day.","Jaanna hai main kaun hoon? Aao, apna din dikhata hoon."],
+ [1,1.6,4.9,"My name is Rahul Yadav. Nice to meet you.","Mera naam Rahul Yadav hai. Aapse milke achha laga."],
+ [2,.4,4.4,"My tool, TRACE, does the boring work. It checks links one by one.","Mera tool TRACE boring kaam karta hai. Links ek-ek karke check karta hai."],
+ [2,4.8,7.9,"One link looks copied. Let me look closer.","Ek link copy lagta hai. Zara dekhta hoon."],
+ [3,.6,4.9,"Same content. Notice ready. That was fast.","Same content. Notice ready. Bahut tez."],
+ [4,1.0,6.9,"Now it scans the one who built it. Me.","Ab ye usko scan karta hai jisne ise banaya. Mujhe."],
+ [5,1.4,5.9,"Senior Automation Developer. Yes, that is me.","Senior Automation Developer. Haan, wo main hoon."],
+ [6,.6,null,P.cap.path.en,P.cap.path.hi],
+ [7,.4,4.9,P.cap.lead.en,P.cap.lead.hi],
+ [8,.4,null,"50% faster. 60% fewer mistakes. Not bad.","50% tez. 60% kam galtiyan. Bura nahi."],
+ [9,.4,null,"Apps, websites, extensions. I build it. AI helps, and I check everything.","Apps, websites, extensions. Main banata hoon. AI madad karta hai, aur main sab check karta hoon."],
+ [10,1.0,null,"That is my day. Want to work together?","Ye mera din hai. Saath kaam karein?"]
+];
+var CUES=CUES_REL.map(function(c){var st=START[c[0]],D=DUR[c[0]];return [st+c[1],c[0]===10?1e9:st+(c[2]==null?D-.1:c[2]),c[3],c[4]]});
+
+/* ---------- reusable desk scene (morning / evening) ---------- */
+function kfC(list,p){p=K(p);var n=list.length-1,x=p*n,i=Math.min(n-1,Math.floor(x)),f=x-i,A=list[i],B=list[i+1];return "rgb("+[0,1,2].map(function(k){return Math.round(A[k]+(B[k]-A[k])*f)}).join(",")+")"}
+function deskScene(kind){
+  var uid="d"+kind,L=h("div","layer");
+  var svg=sv("svg",{viewBox:"0 8 160 76",width:"100%",height:"100%",preserveAspectRatio:"xMidYMid slice"});
+  svg.style.cssText="width:100%;height:100%;display:block";
+  var defs=sv("defs",{},svg);
+  var sg=sv("linearGradient",{id:uid+"sky",x1:0,y1:0,x2:0,y2:1},defs),stops=[0,.55,1].map(function(o){return sv("stop",{offset:o,"stop-color":"#000"},sg)});
+  var sunG=sv("radialGradient",{id:uid+"sun"},defs);sv("stop",{offset:0,"stop-color":"#fff4cf","stop-opacity":.95},sunG);sv("stop",{offset:1,"stop-color":"#ffb36b","stop-opacity":0},sunG);
+  var vg=sv("radialGradient",{id:uid+"vig",cx:.5,cy:.5,r:.75},defs);sv("stop",{offset:.55,"stop-color":"#000","stop-opacity":0},vg);sv("stop",{offset:1,"stop-color":"#000","stop-opacity":.62},vg);
+  var dg=sv("linearGradient",{id:uid+"desk",x1:0,y1:0,x2:0,y2:1},defs);sv("stop",{offset:0,"stop-color":"#25356a"},dg);sv("stop",{offset:1,"stop-color":"#0c1330"},dg);
+  var spG=sv("radialGradient",{id:uid+"spill"},defs);sv("stop",{offset:0,"stop-color":"#22d3ee","stop-opacity":.55},spG);sv("stop",{offset:1,"stop-color":"#22d3ee","stop-opacity":0},spG);
+  var fb=sv("filter",{id:uid+"b1",x:"-20%",y:"-20%",width:"140%",height:"140%"},defs);sv("feGaussianBlur",{stdDeviation:.7},fb);
+  var fb2=sv("filter",{id:uid+"b2",x:"-50%",y:"-50%",width:"200%",height:"200%"},defs);sv("feGaussianBlur",{stdDeviation:2.4},fb2);
+  var fg=sv("filter",{id:uid+"gl",x:"-50%",y:"-50%",width:"200%",height:"200%"},defs);sv("feGaussianBlur",{stdDeviation:1.6},fg);
+  var fn=sv("filter",{id:uid+"gr",x:0,y:0,width:"100%",height:"100%"},defs);sv("feTurbulence",{type:"fractalNoise",baseFrequency:".85",numOctaves:2,seed:3},fn);sv("feColorMatrix",{type:"saturate",values:"0"},fn);
+  var fw=sv("filter",{id:uid+"wb",x:"-5%",y:"-5%",width:"110%",height:"110%"},defs);sv("feTurbulence",{type:"fractalNoise",baseFrequency:".035",numOctaves:2,seed:4,result:"n"},fw);sv("feDisplacementMap",{in:"SourceGraphic",in2:"n",scale:1.5},fw);
+  var layers=[];function layer(d){var g=sv("g",{},svg);layers.push({g:g,d:d});return g}
+  /* L0 sky, stars, sun */
+  var g0=layer(.05);sv("rect",{x:-300,y:-200,width:760,height:400,fill:"url(#"+uid+"sky)"},g0);
+  var stars=[];for(var i=0;i<26;i++){var r=rng(i*91+7);stars.push(sv("circle",{cx:-20+r()*200,cy:8+r()*40,r:.25+r()*.5,fill:"#dbe8ff"},g0))}
+  var glow=sv("circle",{cx:118,cy:90,r:30,fill:"url(#"+uid+"sun)"},g0),sun=sv("circle",{cx:118,cy:90,r:6.500,fill:"#ffe8a8"},g0);
+  /* L1 far skyline (blurred) and L2 mid skyline */
+  var wins=[];
+  function skyline(g,count,x0,step,wMin,wVar,hMin,hVar,base,seed,wr){var out=[];
+    for(var i=0;i<count;i++){var r=rng(seed+i*13),w=wMin+r()*wVar,hh=hMin+r()*hVar,x=x0+i*step;
+      var b=sv("rect",{x:x,y:base-hh,width:w,height:hh+30},g);out.push(b);
+      var cols=Math.max(1,Math.floor(w/wr)),rows=Math.floor(hh/wr);
+      for(var cx=0;cx<cols;cx++)for(var cy=0;cy<rows;cy++){var q=r();if(q<.55)wins.push({e:sv("rect",{x:x+1+cx*wr,y:base-hh+1.5+cy*wr,width:wr*.45,height:wr*.5,fill:"#ffd27a"},g),t:q/.55})}}
+    return out}
+  var g1=layer(.3);g1.setAttribute("filter","url(#"+uid+"b1)");var far=skyline(g1,16,-40,14,9,6,14,22,62,11,3.2);
+  var g2=layer(.6);g2.setAttribute("filter","url(#"+uid+"wb)");var mid=skyline(g2,9,-26,24,14,9,24,26,68,29,4.2);mid.forEach(function(e){e.setAttribute("stroke","#030712");e.setAttribute("stroke-width",".9")});
+  /* L3 avatar */
+  var g3=layer(1.0);sv("ellipse",{cx:41,cy:72,rx:13,ry:2.200,fill:"#000",opacity:".35"},g3);
+  var av=sv("g",{},g3);var avOld=sv("use",{href:"#avatar",x:28,y:44,width:26,height:32.500},av);var avImg=sv("image",{href:P.avatar,x:24,y:39.500,width:34,height:34},av);avImg.addEventListener("load",function(){avOld.setAttribute("display","none")});avImg.addEventListener("error",function(){avImg.setAttribute("display","none")});
+  /* L4 desk + laptop */
+  var g4=layer(1.12);g4.setAttribute("filter","url(#"+uid+"wb)");sv("rect",{x:-300,y:70,width:760,height:200,fill:"url(#"+uid+"desk)"},g4);sv("rect",{x:-300,y:70,width:760,height:.9,fill:"#7ee9fb",opacity:".45"},g4);
+  var spill=sv("ellipse",{cx:80,cy:73,rx:30,ry:5,fill:"url(#"+uid+"spill)",opacity:0},g4);
+  sv("path",{d:"M57 71.500 L103 71.500 L99 65.500 L61 65.500 Z",fill:"#34477d",stroke:"#030712","stroke-width":.9,"stroke-linejoin":"round"},g4);sv("path",{d:"M61 65.500 L99 65.500 L99.600 66.500 L60.400 66.500Z",fill:"#5a73b0"},g4);
+  var bez=sv("rect",{x:63.500,y:45.500,width:33,height:20.500,rx:1.800,fill:"#0b1124",stroke:"#030712","stroke-width":1},g4);
+  var scr=sv("rect",{x:65,y:47,width:30,height:17.500,rx:1,fill:"#08101f"},g4);
+  var scrGlow=sv("rect",{x:65,y:47,width:30,height:17.500,rx:1,fill:"#22d3ee",opacity:0,filter:"url(#"+uid+"gl)"},g4);
+  var lines=[];for(var j=0;j<4;j++){lines.push(sv("rect",{x:67.500,y:49.500+j*3.600,width:9+((j*7)%14),height:1.300,rx:.5,fill:"#22d3ee",opacity:0},g4))}
+  /* L5 foreground blur (depth) */
+  var g5=layer(1.9);g5.setAttribute("filter","url(#"+uid+"b2)");
+  [[-4,80,16,5,-20],[6,86,12,4,10],[150,82,16,5,22],[160,88,12,4,-8]].forEach(function(q){sv("ellipse",{cx:q[0],cy:q[1],rx:q[2],ry:q[3],transform:"rotate("+q[4]+" "+q[0]+" "+q[1]+")",fill:"#0d2a3a"},g5)});
+  var speed=sv("g",{opacity:0,stroke:"#fff","stroke-width":.35,"stroke-linecap":"round"},svg);
+  for(var q=0;q<28;q++){var an=q/28*Math.PI*2+rng(q+5)()*.1,r1=22+rng(q+9)()*14,r2=r1+30+rng(q+3)()*40;sv("line",{x1:80+Math.cos(an)*r1,y1:56+Math.sin(an)*r1*.7,x2:80+Math.cos(an)*r2,y2:56+Math.sin(an)*r2*.7},speed)}
+  /* overlays: halftone dots (comic print) */
+  var pat=sv("pattern",{id:uid+"ht",width:2.6,height:2.6,patternUnits:"userSpaceOnUse",patternTransform:"rotate(30)"},defs);sv("circle",{cx:1.3,cy:1.3,r:.55,fill:"#02050f"},pat);
+  var mk=sv("mask",{id:uid+"hm"},defs),mg=sv("linearGradient",{id:uid+"hg",x1:0,y1:0,x2:0,y2:1},defs);sv("stop",{offset:0,"stop-color":"#000"},mg);sv("stop",{offset:.55,"stop-color":"#444"},mg);sv("stop",{offset:1,"stop-color":"#fff"},mg);
+  sv("rect",{x:-60,y:-60,width:280,height:200,fill:"url(#"+uid+"hg)"},mk);
+  sv("rect",{x:-60,y:-60,width:280,height:200,fill:"url(#"+uid+"ht)",mask:"url(#"+uid+"hm)",opacity:".38"},svg);
+  /* overlays */
+  sv("rect",{x:-60,y:-60,width:280,height:200,fill:"url(#"+uid+"vig)"},svg);
+  sv("rect",{x:-60,y:-60,width:280,height:200,fill:"#fff",filter:"url(#"+uid+"gr)",opacity:".10","style":"mix-blend-mode:overlay"},svg);
+  var clock=sv("text",{x:80,y:28,"text-anchor":"middle","font-size":12,"font-weight":800,fill:"#fff","font-family":"ui-monospace,Menlo,Consolas,monospace",stroke:"#04121a","stroke-width":.5},svg);clock.textContent="6:00 AM";
+  L.appendChild(svg);
+  var o={speed:speed,el:L,svg:svg,stars:stars,sun:sun,glow:glow,av:av,lines:lines,clock:clock,spill:spill,scrGlow:scrGlow};
+  o.sky=function(a,b,c){stops[0].setAttribute("stop-color",a);stops[1].setAttribute("stop-color",b);stops[2].setAttribute("stop-color",c)};
+  o.city=function(fc,mc,night){far.forEach(function(e){e.setAttribute("fill",fc)});mid.forEach(function(e){e.setAttribute("fill",mc)});wins.forEach(function(w){w.e.setAttribute("opacity",String(K((night-w.t)*6)*.9))})};
+  o.cam=function(z,pan){var fx=80,fy=56;layers.forEach(function(l){var sc=1+z*l.d;l.g.setAttribute("transform","translate("+(fx+pan*l.d)+" "+fy+") scale("+sc+") translate("+(-fx)+" "+(-fy)+")")})};
+  o.sunAt=function(cy,col){sun.setAttribute("cy",String(cy));glow.setAttribute("cy",String(cy));sun.setAttribute("fill",col)};
+  o.screen=function(on){lines.forEach(function(l,i){l.setAttribute("opacity",String(on*(.3+.6*(i%2?.8:1))))});scrGlow.setAttribute("opacity",String(.25*on));spill.setAttribute("opacity",String(on))};
+  return o;
+}
+
+/* ---------- build scenes ---------- */
+function build(){
+  stage.querySelectorAll(".layer").forEach(function(n){n.remove()});
+  scenes=[];
+
+  /* S0 morning */
+  (function(){
+    var d=deskScene("m");stage.appendChild(d.el);
+    var sf=mkSfx(d.el,"BEEP! BEEP!","8%","14%",-7);
+    var cov=h("div","cover");cov.innerHTML='<div class="cv-in"><div class="cv-price">FREE<br>ISSUE</div><div class="cv-title">'+P.name.split(" ").join("<br>")+'</div><div class="cv-art"><img src="'+P.avatar+'" alt="" onerror="this.remove()"></div><div class="cv-strip">'+P.coverLine+'</div><div class="cv-foot">ISSUE #1 &middot; '+P.city.toUpperCase()+'</div></div>';
+    d.el.appendChild(cov);var cvIn=cov.firstChild;
+    scenes.push({el:d.el,noExit:true,u:function(lt){
+      var lt0=lt;lt=Math.max(0,lt0-2.2);var lt1=lt;lt=Math.floor(lt*12)/12;   /* animated on twos (12 fps) like the film */
+      /* comic cover opening (first 2.2 s) */
+      if(lt0<2.2){cov.style.display="flex";var cq=sp(seg(lt0,0,.6)),cf=seg(lt0,1.7,2.2);cov.style.opacity=String(1-cf);cvIn.style.transform="scale("+((.82+.18*cq)*(1+.5*eo(cf)))+") rotate("+(-4*(1-cq))+"deg)"}else cov.style.display="none";
+      d.svg.setAttribute("preserveAspectRatio",stage.clientWidth/stage.clientHeight<1.35?"xMidYMid meet":"xMidYMid slice");
+      sf(lt,.15,2.2);
+      var p=seg(lt,1.0,4.2);
+      d.sky(kfC([[6,9,30],[40,50,120],[80,160,235]],p),kfC([[16,22,60],[240,130,105],[150,205,255]],p),kfC([[40,30,70],[255,185,115],[225,238,255]],p));
+      d.city(kfC([[14,22,58],[110,100,150],[150,175,215]],p),kfC([[9,14,38],[60,50,100],[70,95,150]],p),1-seg(lt,1.5,4.5));
+      d.stars.forEach(function(s){s.setAttribute("opacity",String(1-seg(lt,.8,3)))});
+      d.sunAt(95-62*eo(seg(lt,1.0,5)),mixc([255,200,130],[255,240,180],seg(lt,1,5)));
+      var cp=sp(seg(lt,0,.7));d.clock.setAttribute("opacity",String(cp*(1-seg(lt,2.8,3.4))));d.clock.setAttribute("transform","translate(0 "+(6*(1-cp))+")");
+      var up=sp(seg(lt,3.0,4.4));d.av.setAttribute("transform","translate(0 "+(34*(1-up))+")");d.av.setAttribute("opacity",up>0?"1":"0");
+      d.screen(seg(lt,3.4,4.0));
+      var l24=Math.floor(lt1*24)/24;d.speed.setAttribute("opacity",String(.7*seg(lt1,8.0,8.3)*(1-seg(lt1,8.6,8.95))));   /* fast push in ones (24 fps) */
+      d.cam(.10*eo(seg(lt,0,8))+3.2*eo(seg(l24,8,9)),-3*eo(seg(lt,0,8)));
+      d.el.style.opacity=String(1-seg(lt1,8.65,9.0));
+    }});
+  })();
+
+  /* S1 who: comic panel title card */
+  (function(){
+    var L=h("div","layer"),pn=mkPanels(),c=h("div","");c.style.cssText="position:relative;z-index:1;text-align:center";
+    var a=h("div","mono","MY NAME IS");a.style.cssText="color:#fff;font-weight:800;letter-spacing:.2em;font-size:clamp(13px,2.6vw,20px);margin-bottom:8px;text-shadow:2px 2px 0 #05080f";
+    var ws=P.name.toUpperCase().split(" ").map(function(w){var e=h("div","big ctitle",w);e.style.cssText="font-size:clamp(54px,15vw,140px);line-height:.95";return e});
+    c.appendChild(a);ws.forEach(function(e){c.appendChild(e)});L.appendChild(pn);L.appendChild(c);stage.appendChild(L);
+    scenes.push({el:L,u:function(lt){
+      var q=sp(seg(lt,.1,.7));pn.style.opacity=String(.6*q);pn.style.transform="translateY("+(30*(1-q))+"px)";
+      a.style.opacity=String(seg(lt,.5,.8));
+      ws.forEach(function(e,i){var t=sp(seg(lt,.6+i*.25,1.2+i*.25));e.style.opacity=String(K(t*2));e.style.transform="scale("+(1.5-.5*t)+") rotate("+(-4*(1-t))+"deg)"});
+    }});
+  })();
+
+  /* S2 scan */
+  (function(){
+    var L=h("div","layer"),w=h("div","win");w.innerHTML='<div class="bar"><i></i><i></i><i></i></div>';
+    var b=h("div","body");
+    var rows=[
+      ["$ trace --run   (demo)",.4,false],
+      ["scanning 5 links ...",1.3,false],
+      ["[1] example-a.test ........ ok",2.1,false],
+      ["[2] example-b.test ........ ok",2.9,false],
+      ["[3] example-c.test ........ possible infringement",3.7,true],
+      ["[4] example-d.test ........ ok",5.0,false],
+      ["[5] example-e.test ........ ok",5.8,false]
+    ];
+    var els=rows.map(function(r){var e=h("div","t-line");b.appendChild(e);return e});
+    w.appendChild(b);L.appendChild(w);stage.appendChild(L);
+    var dm=h("div","demo","Demo");dm.style.cssText="position:absolute;top:18px;right:20px";L.appendChild(dm);
+    var sf=mkSfx(L,"FOUND!","6%","10%",-6);
+    scenes.push({el:L,u:function(lt){
+      sf(lt,3.7,5.0);
+      rows.forEach(function(r,i){
+        var n=Math.floor(Math.max(0,lt-r[1])*55);var txt=r[0].slice(0,n);els[i].textContent=txt||" ";
+        els[i].className="t-line"+(r[2]&&lt>r[1]+1.3?" flag":"");
+      });
+    }});
+  })();
+
+  /* S3 analysis */
+  (function(){
+    var L=h("div","layer"),w=h("div","win");w.innerHTML='<div class="bar"><i></i><i></i><i></i></div>';
+    var b=h("div","body");
+    var two=h("div","");two.style.cssText="display:flex;gap:14px;justify-content:center;margin-bottom:18px";
+    function cardx(t){var c=h("div","");c.style.cssText="flex:1;border:1px solid #2a3b61;border-radius:10px;padding:12px;background:#0e1730;max-width:260px";
+      var tt=h("div","mono",t);tt.style.cssText="font-size:12px;color:#7f93b4;margin-bottom:8px";c.appendChild(tt);
+      for(var i=0;i<4;i++){var l=h("div","");l.style.cssText="height:7px;border-radius:4px;background:#22304f;margin:7px 0;width:"+(60+((i*17)%40))+"%";c.appendChild(l)}return c}
+    var c1=cardx("original"),c2=cardx("flagged (demo)");two.appendChild(c1);two.appendChild(c2);b.appendChild(two);
+    var lab=h("div","bar-row");lab.innerHTML='<div class="top"><span>Match</span><b>high</b></div><div class="track"><div class="fill"></div></div>';b.appendChild(lab);
+    var stamp=h("div","mono","NOTICE READY");stamp.style.cssText="text-align:center;font-weight:800;font-size:clamp(18px,4vw,30px);color:#22d3ee;margin-top:14px;opacity:0";b.appendChild(stamp);
+    w.appendChild(b);L.appendChild(w);stage.appendChild(L);
+    var fill=$(".fill",lab);
+    var sf=mkSfx(L,"MATCH!","62%","8%",7);
+    scenes.push({el:L,u:function(lt){
+      sf(lt,1.0,2.6);
+      c1.style.opacity=String(seg(lt,0,.4));c2.style.opacity=String(seg(lt,.3,.7));
+      fill.style.width=(88*sp(seg(lt,1.0,2.4)))+"%";
+      var q=sp(seg(lt,3.0,3.6));stamp.style.opacity=String(q);stamp.style.transform="scale("+(1.15-.15*q)+")";
+    }});
+  })();
+
+  /* S4 face + data */
+  (function(){
+    var L=h("div","layer"),gr=h("div","face-grid");
+    var sb=h("div","scanbox");
+    var s=sv("svg",{viewBox:"0 0 40 50"},sb);var fOld=sv("use",{href:"#avatar",x:0,y:0,width:40,height:50},s);var fImg=sv("image",{href:P.avatar,x:-2,y:2,width:44,height:44},s);fImg.addEventListener("load",function(){fOld.setAttribute("display","none")});fImg.addEventListener("error",function(){fImg.setAttribute("display","none")});
+    var dots=[[14.3,22.7],[25.7,22.7],[20,27.1],[12.5,17.8],[27.5,17.8],[20,30.2],[20,34.6]].map(function(p){return sv("circle",{cx:p[0],cy:p[1],r:1,fill:"#22d3ee",opacity:0},s)});
+    var line=h("div","scanline");sb.appendChild(line);
+    var data=h("div","data");
+    var rowsD=[["name",P.name,3.0],["city",P.city,3.8],["builds",P.buildShort,4.6],["status",P.status,5.4]];
+    var drs=rowsD.map(function(r){var e=h("div","","");data.appendChild(e);return e});
+    var dm=h("div","demo","Demo scan");dm.style.marginTop="6px";data.appendChild(dm);
+    gr.appendChild(sb);gr.appendChild(data);L.appendChild(gr);stage.appendChild(L);
+    scenes.push({el:L,u:function(lt){
+      var sc=seg(lt,.8,3.0);line.style.top=(sc*100)+"%";line.style.opacity=(sc>0&&sc<1)?"1":"0";
+      dots.forEach(function(d,i){d.setAttribute("opacity",String(seg(lt,2.0+i*.15,2.3+i*.15)))});
+      rowsD.forEach(function(r,i){var n=Math.floor(Math.max(0,lt-r[2])*40);var v=r[1].slice(0,n);
+        drs[i].innerHTML=n>0?'<span class="k">'+r[0]+': </span>'+v:" "});
+    }});
+  })();
+
+  /* S5 decode */
+  (function(){
+    var L=h("div","layer"),c=h("div","");c.style.textAlign="center";
+    var LN=P.roleLines.map(function(){var e=h("div","big mono");e.style.cssText="letter-spacing:.04em;font-size:clamp(24px,8vw,76px)";return e});
+    var sm=h("div","mono","author found: "+P.name);sm.style.cssText="margin-top:18px;color:#22d3ee;font-size:clamp(14px,3vw,20px);opacity:0";
+    c.style.cssText+=";position:relative;z-index:1";
+    LN.forEach(function(e){c.appendChild(e)});c.appendChild(sm);L.appendChild(c);stage.appendChild(L);
+    var ALPHA="ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&@";
+    function scr(txt,off,lt){
+      var out="";for(var i=0;i<txt.length;i++){
+        var rt=1.1+(off+i)*.09;
+        if(lt>=rt){out+=txt[i]}else{var r=rng((i+off)*977+Math.floor(lt*18))();out+=ALPHA[Math.floor(r*ALPHA.length)]}
+      }return out}
+    scenes.push({el:L,u:function(lt){
+      var a=seg(lt,.15,.5),off=0,tot=P.roleLines.join("").length;LN.forEach(function(e,i){e.style.opacity=String(lt<.6?a*.5:1);e.textContent=scr(P.roleLines[i],off,lt);e.className="big mono"+(lt>1.1+tot*.09?" accent":"");off+=P.roleLines[i].length});
+      sm.style.opacity=String(seg(lt,3.2,3.7));
+    }});
+  })();
+
+  /* S6 path (biography) */
+  (function(){
+    var L=h("div","layer");L.style.padding="14px 0 150px";
+    var wrap=h("div","tl-wrap"),line=h("div","tl-line");wrap.appendChild(line);
+    var items=P.phases.map(function(x){return [x.when,x.title,x.sub]});
+    var IW=230,els=items.map(function(it,i){
+      var e=h("div","tl-item");e.style.left=(i*IW)+"px";
+      e.innerHTML='<div class="y">'+it[0]+'</div><div class="dot"></div><div class="tx">'+it[1]+'</div><div class="sm">'+it[2]+'</div>';wrap.appendChild(e);return e});
+    L.appendChild(wrap);stage.appendChild(L);
+    scenes.push({el:L,u:function(lt){
+      var vw=stage.clientWidth,fi=Math.min(items.length-1,Math.max(0,(lt-.3)/1.6));
+      var pan=Math.max(0,fi*IW-.62*vw);var base=Math.max(24,.12*vw);
+      wrap.style.transform="translateX("+(base-pan)+"px)";
+      line.style.width=(fi*IW+8)+"px";
+      els.forEach(function(e,i){var q=sp(seg(lt,.3+i*1.6-.1,.3+i*1.6+.5));e.style.opacity=String(K(q));e.style.transform="translateY("+(16*(1-q))+"px)"});
+    }});
+  })();
+
+  /* S7 team lead */
+  (function(){
+    var L=h("div","layer"),c=h("div","");c.style.cssText="width:min(560px,92%);text-align:center";
+    var s=sv("svg",{viewBox:"0 0 200 150",width:"100%"},null);s.style.maxHeight="46vh";
+    var cx=100,cy=70,R=52,N=6,nodes=[],lines=[],pulse;
+    for(var i=0;i<N;i++){var an=(i/N)*Math.PI*2-Math.PI/2,x=cx+Math.cos(an)*R*1.45,y=cy+Math.sin(an)*R*.95;
+      lines.push(sv("line",{x1:cx,y1:cy,x2:x,y2:y,stroke:"#2a3b61","stroke-width":1.2},s));
+      nodes.push({el:sv("circle",{cx:x,cy:y,r:7,fill:"#111a30",stroke:"#2a3b61","stroke-width":1.5},s),x:x,y:y})}
+    sv("circle",{cx:cx,cy:cy,r:15,fill:"#22d3ee"},s);
+    var lead=sv("text",{x:cx,y:cy+3,"text-anchor":"middle","font-size":8,"font-weight":800,fill:"#04121a","font-family":"ui-monospace,Menlo,Consolas,monospace"},s);lead.textContent=P.leadLabel;
+    pulse=sv("circle",{cx:cx,cy:cy,r:3.2,fill:"#fff",opacity:0},s);
+    var t=h("div","big");t.style.cssText="font-size:clamp(26px,6vw,48px);margin-top:6px";t.innerHTML=P.leadTitle[0]+' <span class="accent">'+P.leadTitle[1]+'</span>';
+    c.appendChild(s);c.appendChild(t);L.appendChild(c);stage.appendChild(L);
+    scenes.push({el:L,u:function(lt){
+      var ns=eo(seg(lt,.2,1.0));
+      nodes.forEach(function(n,i){n.el.setAttribute("opacity",String(seg(lt,.2+i*.08,.5+i*.08)))});
+      lines.forEach(function(l,i){l.setAttribute("opacity",String(seg(lt,.2+i*.08,.5+i*.08)))});
+      /* pulse goes out to each node in turn: cause then effect */
+      var k=Math.floor(Math.max(0,(lt-1.2))/.45),f=((lt-1.2)%.45)/.45;
+      if(lt>=1.2&&k<N){var n=nodes[k];pulse.setAttribute("cx",String(cx+(n.x-cx)*f));pulse.setAttribute("cy",String(cy+(n.y-cy)*f));pulse.setAttribute("opacity","1")}else pulse.setAttribute("opacity","0");
+      nodes.forEach(function(n,i){var on=lt>1.2+(i+1)*.45;n.el.setAttribute("fill",on?"#22d3ee":"#111a30");n.el.setAttribute("stroke",on?"#22d3ee":"#2a3b61")});
+      t.style.opacity=String(seg(lt,3.7,4.2));
+    }});
+  })();
+
+  /* S8 results */
+  (function(){
+    var L=h("div","layer"),w=h("div","win");w.innerHTML='<div class="bar"><i></i><i></i><i></i></div>';
+    var b=h("div","body");
+    var R=P.results.map(function(r,i){return [r.label,r.value,r.fill,.6+i*.8]});
+    var rows=R.map(function(r){var e=h("div","bar-row");e.innerHTML='<div class="top"><span>'+r[0]+'</span><b>'+r[1]+'</b></div><div class="track"><div class="fill"></div></div>';b.appendChild(e);return e});
+    w.appendChild(b);L.appendChild(w);stage.appendChild(L);
+    scenes.push({el:L,u:function(lt){
+      R.forEach(function(r,i){var q=sp(seg(lt,r[3],r[3]+.9));var f=$(".fill",rows[i]);f.style.width=(r[2]*q)+"%";rows[i].style.opacity=String(seg(lt,r[3]-.2,r[3]+.1))});
+    }});
+  })();
+
+  /* S9 builds */
+  (function(){
+    var L=h("div","layer"),c=h("div","");c.style.cssText="width:min(820px,94%);text-align:center";
+    var t=h("div","big");t.style.cssText="font-size:clamp(24px,5.5vw,44px);margin-bottom:18px";t.innerHTML='I <span class="accent">build</span>';
+    var row=h("div","row");
+    var items=P.build;
+    var ch=items.map(function(x){var e=h("span","chip",x);e.style.cssText="font-size:clamp(13px,2.6vw,18px);padding:8px 16px;background:#111a30;border-color:#2a3b61;color:#e6edf7;opacity:0";row.appendChild(e);return e});
+    c.appendChild(t);c.appendChild(row);L.appendChild(c);stage.appendChild(L);
+    scenes.push({el:L,u:function(lt){
+      ch.forEach(function(e,i){var q=sp(seg(lt,.3+i*.42,.8+i*.42));e.style.opacity=String(K(q));e.style.transform="translateX("+(40*(1-q))+"px)"});
+    }});
+  })();
+
+  /* S10 evening + end */
+  (function(){
+    var d=deskScene("e");d.clock.setAttribute("opacity","0");d.stars.forEach(function(x){x.setAttribute("opacity","0")});
+    var ov=h("div","row");ov.style.cssText="position:absolute;left:0;right:0;bottom:108px;pointer-events:none;padding:0 12px;opacity:0;z-index:6";
+    function pl(label,href,pri){var a=h("a","pill",label);a.href=href;a.target="_blank";a.rel="noopener";if(!pri){a.style.background="#111a30";a.style.color="#e6edf7";a.style.borderColor="#2a3b61"}return a}
+    ov.appendChild(pl("LinkedIn",P.links.linkedin,true));
+    ov.appendChild(pl("GitHub",P.links.github));
+    ov.appendChild(pl("YouTube",P.links.youtube));
+    var more=h("button","pill","See all details");more.type="button";more.onclick=function(){setMode("direct",true);window.scrollTo(0,0)};ov.appendChild(more);
+    d.el.appendChild(ov);stage.appendChild(d.el);
+    scenes.push({el:d.el,last:true,u:function(lt){
+      var lt1=lt;lt=Math.floor(lt*12)/12;
+      d.svg.setAttribute("preserveAspectRatio",stage.clientWidth/stage.clientHeight<1.35?"xMidYMid meet":"xMidYMid slice");
+      var p=seg(lt,0,3);
+      d.sky(kfC([[80,160,235],[70,55,130],[18,14,48]],p),kfC([[150,205,255],[210,95,110],[44,28,78]],p),kfC([[225,238,255],[255,150,80],[110,56,90]],p));
+      d.city(kfC([[150,175,215],[100,80,120],[16,22,56]],p),kfC([[70,95,150],[50,40,90],[10,14,36]],p),p);
+      d.sunAt(34+55*eo(p),mixc([255,240,180],[255,120,80],p));
+      d.screen(1);
+      d.cam(1.3*(1-eo(seg(lt,0,2.6)))+.06,0);
+      ov.style.opacity=String(seg(lt1,2.4,3.2));ov.style.pointerEvents=lt1>2.6?"auto":"none";
+    }});
+  })();
+}
+
+/* ---------- segments / hud ---------- */
+var segsEl=$("#segs"),segFill=[];
+DUR.forEach(function(d,i){var b=h("button","seg");b.type="button";b.style.flex=String(d);b.setAttribute("aria-label","Scene "+(i+1));b.innerHTML="<i></i>";b.onclick=function(){T=START[i];render(T)};segsEl.appendChild(b);segFill.push(b.firstChild)});
+
+/* ---------- main render (pure function of T) ---------- */
+var T=0,playing=false,lastTs=0,capShown=-1,capEl=$("#cap");
+function sceneAt(t){for(var i=START.length-1;i>=0;i--){if(t>=START[i])return i}return 0}
+function render(t){
+  if(!scenes.length)return;
+  var cur=sceneAt(t);
+  scenes.forEach(function(s,i){
+    var lt=t-START[i],D=DUR[i],vis=lt>=0&&(s.last||lt<D);
+    if(!vis){if(s.el.style.display!=="none")s.el.style.display="none";return}
+    s.el.style.display="flex";
+    var p=eo(seg(lt,0,.45)),q=(s.noExit||s.last)?0:eo(seg(lt,D-.3,D));
+    var x=(i===0?0:(1-p)*9)-q*9;
+    s.el.style.transform="translateX("+x+"vw)";
+    if(i!==0)s.el.style.opacity=String((i===10?seg(lt,0,.2):seg(lt,0,.2))*(1-q));
+    s.u(lt);
+  });
+  /* captions */
+  var ci=-1;for(var k=0;k<CUES.length;k++){if(t>=CUES[k][0]&&t<CUES[k][1]){ci=k;break}}
+  if(ci!==capShown){capShown=ci;if(ci>=0){$(".en",capEl).textContent=CUES[ci][2];$(".hi",capEl).textContent=CUES[ci][3]}}
+  if(ci>=0){var c=CUES[ci],o=Math.min(seg(t,c[0],c[0]+.25),1-seg(t,c[1]-.25,c[1]));capEl.style.opacity=String(c[1]>1e8?seg(t,c[0],c[0]+.4):o)}else capEl.style.opacity="0";
+  /* hud */
+  segFill.forEach(function(f,i){f.style.width=(100*seg(t,START[i],START[i]+DUR[i]))+"%"});
+  $("#clock").textContent=Math.floor(t/60)+":"+("0"+Math.floor(t%60)).slice(-2);
+}
+function resize(){stage.style.height=Math.max(420,innerHeight-62-74)+"px"}
+function frame(ts){
+  if(playing){var dt=lastTs?Math.min(.1,(ts-lastTs)/1000):0;T=Math.min(T+dt,TOTAL-.001);if(T>=TOTAL-.01)playing=false;if(mode==="visual")render(T);syncPlay()}
+  lastTs=ts;requestAnimationFrame(frame);
+}
+function syncPlay(){$("#play").innerHTML=playing?"&#10074;&#10074;":"&#9654;"}
+$("#play").onclick=function(){if(T>=TOTAL-.05)T=0;playing=!playing;syncPlay()};
+$("#prev").onclick=function(){var i=sceneAt(T);T=(T-START[i]>1.2)?START[i]:START[Math.max(0,i-1)];render(T)};
+$("#next").onclick=function(){var i=sceneAt(T);T=START[Math.min(START.length-1,i+1)];render(T)};
+document.addEventListener("keydown",function(e){
+  if(mode!=="visual")return;
+  if(e.key==="ArrowRight"){$("#next").click()}else if(e.key==="ArrowLeft"){$("#prev").click()}else if(e.key===" "&&e.target.tagName!=="BUTTON"&&e.target.tagName!=="A"){e.preventDefault();$("#play").click()}
+});
+window.addEventListener("resize",function(){if(mode==="visual"){resize();render(T)}});
+window.__seek=function(t){T=t;render(T)};
+
+/* ---------- direct page from PROFILE ---------- */
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fillPage(){
+  document.title=P.name+" | "+P.title;
+  $(".brand").textContent=P.name.toUpperCase();
+  $("#pAv").src=P.avatar;$("#pName").textContent=P.name;$("#pSub").textContent=P.title+" \u00b7 "+P.city;
+  var ab=$("#pAbout");P.about.forEach(function(a){ab.appendChild(h("p","",esc(a.en)));ab.appendChild(h("p","hi",esc(a.hi)))});
+  var f=$("#pFacts");P.facts.forEach(function(x){f.appendChild(h("div","fact","<b>"+esc(x.big)+"</b>"+esc(x.en)+'<div class="hi">'+esc(x.hi)+"</div>"))});
+  var bd=$("#pBuild");P.build.forEach(function(x){bd.appendChild(h("span","chip",esc(x)))});
+  var sk=$("#pSkills");P.skills.forEach(function(x){sk.appendChild(h("div","card","<h3>"+esc(x.h)+'</h3><div class="tags">'+esc(x.t)+"</div>"))});
+  var wk=$("#pWork");P.work.forEach(function(w){
+    wk.appendChild(h("div","card job","<h3>"+esc(w.title)+'</h3><div class="meta">'+esc([w.org,w.when,w.place].join(" \u00b7 "))+"</div><ul>"+w.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+"</ul>"+(w.hi?'<div class="hi">'+esc(w.hi)+"</div>":"")))});
+  var ed=$("#pEdu");P.education.forEach(function(e){ed.appendChild(h("div","card","<h3>"+esc(e.title)+'</h3><div class="meta">'+esc(e.org+" \u00b7 "+e.when)+"</div>"+esc(e.note)))});
+  $("#lnkLi").href=P.links.linkedin;$("#lnkGh").href=P.links.github;$("#lnkYt").href=P.links.youtube;$("#lnkYt2").href=P.links.youtube;
+}
+
+/* ---------- start ---------- */
+fillPage();
+build();
+var want=qs.get("mode"),saved=null;try{saved=localStorage.getItem("mode")}catch(e){}
+var m=want||saved||"visual";
+if(reduce&&!want)m="direct";
+T=parseFloat(qs.get("t"))||0;
+setMode(m,false);
+if(m==="visual"){render(T);playing=!reduce&&!qs.get("pause")}
+syncPlay();requestAnimationFrame(frame);
 })();
 </script>
 </body>
