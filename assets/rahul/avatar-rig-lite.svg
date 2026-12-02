@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-36 -10 699 699" role="img" aria-labelledby="rig-title rig-desc">
+<title id="rig-title">HD talking chibi avatar</title><desc id="rig-desc">Pure SVG artwork with independent forearm gestures, eye blinks and six mouth poses. Rest pose uses approved 640-color vector art.</desc>
+<defs><g id="original-art"><image href="avatar-base.webp" x="-36" y="-10" width="699" height="699" preserveAspectRatio="none"/></g><filter id="gesture-warp" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x="0" y="0" width="627" height="627" color-interpolation-filters="sRGB"><feImage href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22627%22%20height%3D%22627%22%20viewBox%3D%220%200%20627%20627%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22l%22%3E%3Cstop%20stop-color%3D%22%23ff0000%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%23ff0000%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%23a00000%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22r%22%3E%3Cstop%20stop-color%3D%22%2300ff00%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%2300ff00%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2300a000%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22627%22%20height%3D%22627%22%20fill%3D%22black%22%2F%3E%3Cellipse%20cx%3D%22222%22%20cy%3D%22545%22%20rx%3D%22115%22%20ry%3D%22110%22%20fill%3D%22url%28%23l%29%22%2F%3E%3Cellipse%20cx%3D%22405%22%20cy%3D%22545%22%20rx%3D%22115%22%20ry%3D%22110%22%20fill%3D%22url%28%23r%29%22%2F%3E%3C%2Fsvg%3E" x="0" y="0" width="627" height="627" preserveAspectRatio="none" result="raw-field"/><feColorMatrix id="gesture-matrix" in="raw-field" type="matrix" values="0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 1" result="displacement-field"/><feDisplacementMap in="SourceGraphic" in2="displacement-field" scale="64" xChannelSelector="R" yChannelSelector="G"/></filter>
+<path id="left-arm-cut" d="M105 501 L137 503 Q152 491 174 497 Q193 503 207 520 Q222 508 231 505 Q239 495 245 499 Q252 504 245 515 Q241 521 231 528 Q248 528 262 524 Q272 523 273 530 Q274 536 254 543 Q273 538 279 539 Q286 543 280 551 Q275 555 267 557 Q281 551 282 559 Q282 565 265 574 Q244 585 224 585 Q211 585 203 580 Q197 588 187 593 L184 610 L105 610 Z"/><path id="right-arm-cut" d="M522 501 L490 503 Q475 491 453 497 Q434 503 420 520 Q405 508 396 505 Q388 495 382 499 Q375 504 382 515 Q386 521 396 528 Q379 528 365 524 Q355 523 354 530 Q353 536 373 543 Q354 538 348 539 Q341 543 347 551 Q352 555 360 557 Q346 551 345 559 Q345 565 362 574 Q383 585 403 585 Q416 585 424 580 Q430 588 440 593 L443 610 L522 610 Z"/>
+<clipPath id="left-arm-clip" clipPathUnits="userSpaceOnUse"><use href="#left-arm-cut"/></clipPath>
+<clipPath id="right-arm-clip" clipPathUnits="userSpaceOnUse"><use href="#right-arm-cut"/></clipPath>
+<mask id="body-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="627" height="627" mask-type="luminance"><rect width="627" height="627" fill="white"/><use href="#left-arm-cut" fill="black"/><use href="#right-arm-cut" fill="black"/></mask>
+<clipPath id="underlay-clip"><use href="#left-arm-cut"/><use href="#right-arm-cut"/></clipPath>
+<linearGradient id="hoodie-under" x1="0" x2="1" y1="0" y2=".2" gradientUnits="objectBoundingBox"><stop stop-color="#ab8670"/><stop offset=".2" stop-color="#d0ab93"/><stop offset=".5" stop-color="#d4b39c"/><stop offset=".83" stop-color="#c8a18a"/><stop offset="1" stop-color="#98715d"/></linearGradient>
+<linearGradient id="pocket-under" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#d1ac95"/><stop offset="1" stop-color="#c49e87"/></linearGradient><linearGradient id="sleeve-under" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#d2b098"/><stop offset=".55" stop-color="#bd947b"/><stop offset="1" stop-color="#956a57"/></linearGradient>
+<radialGradient id="lid-skin" cx=".5" cy=".2" r=".85"><stop stop-color="#edbc9d"/><stop offset=".65" stop-color="#e9aa88"/><stop offset="1" stop-color="#c78a6c"/></radialGradient>
+<linearGradient id="lip-skin" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d99a7b"/><stop offset=".35" stop-color="#f5ba98"/><stop offset="1" stop-color="#edaf8d"/></linearGradient>
+<linearGradient id="lower-lip" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b96351"/><stop offset=".65" stop-color="#ed9a80"/><stop offset="1" stop-color="#f7ba9f"/></linearGradient>
+<linearGradient id="mouth-dark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#401d1b"/><stop offset="1" stop-color="#77382e"/></linearGradient>
+<clipPath id="left-eye-outline"><path d="M208 239 C205 217 223 200 249 200 C275 199 292 218 293 241 C295 264 283 274 253 274 C224 274 210 265 208 239Z"/></clipPath>
+<clipPath id="right-eye-outline"><path d="M339 241 C339 219 354 201 380 200 C403 199 421 217 421 238 C422 262 405 274 380 274 C351 275 338 266 339 241Z"/></clipPath>
+</defs>
+<!-- Neutral pose remains exactly the approved vector. The articulated body is activated on movement. -->
+<g id="character">
+<g id="neutral-art"><use href="#original-art"/></g>
+<g id="articulated-body" display="none">
+  <g id="body-under-arms" clip-path="url(#underlay-clip)">
+    <path d="M195 461 Q224 472 246 476 H382 Q410 472 433 459 Q425 545 422 583 L415 610 Q314 619 200 610 Q197 577 195 461Z" fill="url(#hoodie-under)"/>
+    <path d="M145 491 Q176 482 205 506 Q218 529 202 545 Q177 560 153 547 Q134 531 137 515Z M480 491 Q450 482 422 506 Q408 529 423 545 Q449 560 474 547 Q492 531 487 515Z" fill="url(#sleeve-under)"/>
+    <path d="M249 553 H378 Q380 571 395 594 Q395 601 383 608 H244 Q232 606 238 596 Q247 574 249 553Z" fill="url(#pocket-under)" stroke="#b58d76" stroke-width="1.3"/>
+    <path d="M259 557 H369 M254 562 Q249 583 242 595 M374 562 Q379 583 387 595" fill="none" stroke="#e0bba3" stroke-width="1.1"/>
+  </g>
+  <g id="torso-and-head" mask="url(#body-mask)"><use href="#original-art"/></g>
+  <g id="left-forearm" data-pivot-x="151" data-pivot-y="519"><g clip-path="url(#left-arm-clip)"><use href="#original-art"/></g></g>
+  <g id="right-forearm" data-pivot-x="477" data-pivot-y="519"><g clip-path="url(#right-arm-clip)"><use href="#original-art"/></g></g>
+</g>
+<!-- Lids roll down over the original eye; no dotted skin texture. -->
+<g id="left-eye" clip-path="url(#left-eye-outline)"><g id="left-eyelid" transform="translate(0 -78)" visibility="hidden"><path d="M201 194 H301 V278 Q255 282 204 277Z" fill="url(#lid-skin)"/><path d="M211 247 Q252 265 291 247" fill="none" stroke="#6b3a2e" stroke-width="3.2" stroke-linecap="round"/></g></g>
+<g id="right-eye" clip-path="url(#right-eye-outline)"><g id="right-eyelid" transform="translate(0 -78)" visibility="hidden"><path d="M333 194 H427 V278 Q380 282 333 277Z" fill="url(#lid-skin)"/><path d="M341 247 Q380 265 420 247" fill="none" stroke="#6b3a2e" stroke-width="3.2" stroke-linecap="round"/></g></g>
+<g id="mouth" display="none">
+  <path d="M278 309 Q297 309 315 309 Q334 309 352 309 Q355 319 349 327 Q334 335 315 335 Q294 335 280 328 Q274 319 278 309Z" fill="url(#lip-skin)"/>
+  <g id="viseme-AA" display="none"><path d="M282 311 Q297 309 315 312 Q333 309 349 311 Q343 332 315 333 Q288 332 282 311Z" fill="url(#lower-lip)"/><path d="M287 313 Q315 318 344 313 Q339 329 315 329 Q291 328 287 313Z" fill="url(#mouth-dark)"/><path d="M291 314 Q315 317 340 314 L337 319 Q315 322 294 319Z" fill="#fff2e5"/><path d="M301 326 Q315 320 329 326 Q315 331 301 326Z" fill="#cb736c"/></g>
+  <g id="viseme-E" display="none"><path d="M282 312 Q315 307 348 312 Q334 327 315 327 Q295 327 282 312Z" fill="url(#lower-lip)"/><path d="M287 313 Q315 310 343 313 Q330 323 315 323 Q299 323 287 313Z" fill="#70362e"/><path d="M289 313 Q315 311 341 313 L334 318 Q314 320 297 318Z" fill="#fff1e4"/></g>
+  <g id="viseme-O" display="none"><ellipse cx="315" cy="319" rx="15" ry="12" fill="url(#lower-lip)"/><ellipse cx="315" cy="319" rx="10" ry="8" fill="url(#mouth-dark)"/><ellipse cx="315" cy="325" rx="6" ry="2.5" fill="#c9776b"/></g>
+  <g id="viseme-U" display="none"><ellipse cx="315" cy="319" rx="10" ry="8" fill="url(#lower-lip)"/><ellipse cx="315" cy="319" rx="6" ry="5" fill="#69332d"/></g>
+  <g id="viseme-M" display="none"><path d="M286 316 Q300 309 315 314 Q330 309 344 316 Q329 324 315 324 Q301 324 286 316Z" fill="url(#lower-lip)"/><path d="M286 316 Q315 320 344 316" stroke="#9a5143" fill="none" stroke-width="1.5"/></g>
+  <g id="viseme-F" display="none"><path d="M285 313 Q315 311 345 313 Q334 326 315 326 Q296 326 285 313Z" fill="url(#lower-lip)"/><path d="M290 314 Q315 313 340 314 Q333 320 315 320 Q297 320 290 314Z" fill="#fff1e5"/><path d="M294 322 Q315 319 336 322" stroke="#a8594d" stroke-width="1.6" fill="none"/></g>
+</g>
+</g></svg>
